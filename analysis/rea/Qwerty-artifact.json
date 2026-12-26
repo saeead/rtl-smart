@@ -1,0 +1,225 @@
+{
+  "evidence_id": "ev_941f48d3c76b79e61d8f5778dec77eecb084ebe2dee1c2843f317473d29009df",
+  "subject": {
+    "name": "pake-qwerty.exe",
+    "digest": {
+      "sha256": "4a3c023e5fef51d130d325cf262e9bf20c03c3e542811520e1d04d574bb3d939"
+    },
+    "local_path": "C:\\Users\\<user>\\AppData\\Local\\Temp\\opencode\\msi-admin\\Qwerty_x64\\PFiles\\Qwerty\\pake-qwerty.exe",
+    "format": "pe",
+    "architecture": null
+  },
+  "provider": {
+    "id": "rea-artifact-graph",
+    "name": "REA safe artifact graph provider",
+    "version": "1"
+  },
+  "analysis_profile": null,
+  "predicate_type": "rea.analysis",
+  "operation": "inspect_artifact",
+  "parameters": {
+    "integrity_policy": "fail",
+    "input_path": "C:\\Users\\<user>\\AppData\\Local\\Temp\\opencode\\msi-admin\\Qwerty_x64\\PFiles\\Qwerty\\pake-qwerty.exe"
+  },
+  "raw_result": null,
+  "normalized_result": {
+    "inspection_id": "ai_66d3051fb29aeb6900269641649c08a26210e76d90d2a4397c3fbee21812d535",
+    "subject": {
+      "manifest_id": "agm_22c08cd2a84b1433c0437f0c9750a64a4a875cc1d978e4be30cbec524f62cee2",
+      "root_artifact_id": "art_2a96cf9f9830d719dde88c89d9662fdb0718b76189d42a3fc40354c7d03782b1",
+      "root_sha256": "4a3c023e5fef51d130d325cf262e9bf20c03c3e542811520e1d04d574bb3d939",
+      "root_format": "pe"
+    },
+    "substeps": [
+      {
+        "substep_id": "ais_b103335f11c2945a4f9d0d79ab259e98f44f0f69428f89e84649d11e98d69087",
+        "operation": "inventory_artifact",
+        "status": "completed",
+        "evidence_id": "ev_a19d8302cc1a18a8d630addfae020f01fd763684e40d1aedb755738d6f8fb3bf",
+        "evidence": {
+          "evidence_id": "ev_a19d8302cc1a18a8d630addfae020f01fd763684e40d1aedb755738d6f8fb3bf",
+          "subject": {
+            "name": "pake-qwerty.exe",
+            "digest": {
+              "sha256": "4a3c023e5fef51d130d325cf262e9bf20c03c3e542811520e1d04d574bb3d939"
+            },
+            "local_path": "C:\\Users\\<user>\\AppData\\Local\\Temp\\opencode\\msi-admin\\Qwerty_x64\\PFiles\\Qwerty\\pake-qwerty.exe",
+            "format": "pe",
+            "architecture": null
+          },
+          "provider": {
+            "id": "rea-artifact-graph",
+            "name": "REA safe artifact graph provider",
+            "version": "1"
+          },
+          "analysis_profile": null,
+          "predicate_type": "rea.analysis",
+          "operation": "inventory_artifact",
+          "parameters": {
+            "integrity_policy": "fail"
+          },
+          "raw_result": null,
+          "normalized_result": {
+            "manifest": {
+              "manifest_id": "agm_22c08cd2a84b1433c0437f0c9750a64a4a875cc1d978e4be30cbec524f62cee2",
+              "root_artifact_id": "art_2a96cf9f9830d719dde88c89d9662fdb0718b76189d42a3fc40354c7d03782b1",
+              "root_sha256": "4a3c023e5fef51d130d325cf262e9bf20c03c3e542811520e1d04d574bb3d939",
+              "root_format": "pe",
+              "graph_sha256": "d728d794f1826d57d53dbbb5c7838de3c7dd78d028cbd26b3a1df75f40bae84e",
+              "node_count": 1,
+              "occurrence_count": 1,
+              "edge_count": 0
+            },
+            "nodes": [
+              {
+                "artifact_id": "art_2a96cf9f9830d719dde88c89d9662fdb0718b76189d42a3fc40354c7d03782b1",
+                "format": "pe",
+                "sha256": "4a3c023e5fef51d130d325cf262e9bf20c03c3e542811520e1d04d574bb3d939",
+                "size": 8598016,
+                "media_type": null,
+                "architecture": null,
+                "content_state": "materialized",
+                "limitations": []
+              }
+            ],
+            "occurrences": [
+              {
+                "occurrence_id": "occ_419fdaaa8699e2525917190521688dba82eca4d5ac60c5680bca502c34b2329d",
+                "artifact_id": "art_2a96cf9f9830d719dde88c89d9662fdb0718b76189d42a3fc40354c7d03782b1",
+                "parent_occurrence_id": null,
+                "logical_path": ".",
+                "entry_kind": "file",
+                "artifact_kind": "executable",
+                "artifact_format": "pe",
+                "declared_size": 8598016,
+                "compressed_size": null,
+                "executable": true,
+                "encrypted": false,
+                "hash_status": "verified",
+                "source_location": null,
+                "limitations": []
+              }
+            ],
+            "edges": [],
+            "provenance": [],
+            "integrity_contradictions": [],
+            "coverage": {
+              "scope": "root",
+              "status": "complete"
+            },
+            "limitations": [
+              "Inventory covers root bytes only; child container entries were not examined."
+            ]
+          },
+          "confidence": "observed",
+          "authority": "shipped-artifact",
+          "environment": null,
+          "limitations": [
+            "Inventory covers root bytes only; child container entries were not examined."
+          ],
+          "relationship_coverage": null,
+          "locations": [],
+          "evidence_links": []
+        }
+      }
+    ],
+    "observations": [
+      {
+        "observation_id": "aio_336e15af9d42ecb5ef85a695281008f28d2098ce080a7df4c9a86756d2302e3a",
+        "kind": "root-manifest",
+        "subject": "art_2a96cf9f9830d719dde88c89d9662fdb0718b76189d42a3fc40354c7d03782b1",
+        "value": {
+          "manifest_id": "agm_22c08cd2a84b1433c0437f0c9750a64a4a875cc1d978e4be30cbec524f62cee2",
+          "root_artifact_id": "art_2a96cf9f9830d719dde88c89d9662fdb0718b76189d42a3fc40354c7d03782b1",
+          "root_sha256": "4a3c023e5fef51d130d325cf262e9bf20c03c3e542811520e1d04d574bb3d939",
+          "root_format": "pe",
+          "graph_sha256": "d728d794f1826d57d53dbbb5c7838de3c7dd78d028cbd26b3a1df75f40bae84e",
+          "node_count": 1,
+          "occurrence_count": 1,
+          "edge_count": 0
+        },
+        "evidence_id": "ev_a19d8302cc1a18a8d630addfae020f01fd763684e40d1aedb755738d6f8fb3bf"
+      }
+    ],
+    "hypotheses": [
+      {
+        "hypothesis_id": "aih_e2a24727fdb91461871d922e8d69446aa3545220da1e3ab2ff179e4f9b33402a",
+        "statement": "The PE artifact may contain managed CLI metadata or native code; inventory bytes alone do not distinguish them.",
+        "confidence": "low",
+        "basis_evidence_ids": [
+          "ev_a19d8302cc1a18a8d630addfae020f01fd763684e40d1aedb755738d6f8fb3bf"
+        ],
+        "limitation": "Format classification proposes a bounded follow-up; it is not semantic proof."
+      }
+    ],
+    "contradictions": [],
+    "unexplored_branches": [
+      {
+        "branch_id": "aib_5e640f8f905c776154d627a8e5cd4bf7da13d03a66e0ed1843338c4598e42d09",
+        "reason": "format-specific-analysis-required",
+        "detail": "inspect_managed_artifact was not run by provider-neutral artifact inspection.",
+        "next_probe": {
+          "operation": "inspect_managed_artifact",
+          "rationale": "Check execution-free CLI metadata before choosing a deep native provider.",
+          "authority": "managed-static-analysis"
+        },
+        "evidence_id": "ev_a19d8302cc1a18a8d630addfae020f01fd763684e40d1aedb755738d6f8fb3bf"
+      },
+      {
+        "branch_id": "aib_4f2190af4cb04aa0d7095780c34773a6e72f27a345bcc5f6c9da979fb86a7504",
+        "reason": "format-specific-analysis-required",
+        "detail": "open_binary was not run by provider-neutral artifact inspection.",
+        "next_probe": {
+          "operation": "open_binary",
+          "rationale": "Open as native code only when managed inspection reports a native or mixed boundary.",
+          "authority": "native-analysis-provider"
+        },
+        "evidence_id": "ev_a19d8302cc1a18a8d630addfae020f01fd763684e40d1aedb755738d6f8fb3bf"
+      }
+    ],
+    "next_probes": [
+      {
+        "operation": "inspect_managed_artifact",
+        "rationale": "Check execution-free CLI metadata before choosing a deep native provider.",
+        "authority": "managed-static-analysis"
+      },
+      {
+        "operation": "open_binary",
+        "rationale": "Open as native code only when managed inspection reports a native or mixed boundary.",
+        "authority": "native-analysis-provider"
+      }
+    ],
+    "coverage": {
+      "status": "complete-within-substeps",
+      "substeps_completed": 1,
+      "observations_retained": 1,
+      "observations_omitted": 0,
+      "hypotheses_retained": 1,
+      "hypotheses_omitted": 0,
+      "unexplored_branches_retained": 2,
+      "unexplored_branches_omitted": 0,
+      "next_probes_retained": 2,
+      "next_probes_omitted": 0
+    },
+    "evidence_links": [
+      "ev_a19d8302cc1a18a8d630addfae020f01fd763684e40d1aedb755738d6f8fb3bf"
+    ],
+    "limitations": [
+      "Inspection derives bounded static hypotheses and next probes; it does not execute the artifact or claim format-specific semantics.",
+      "Inventory covers root bytes only; child container entries were not examined."
+    ]
+  },
+  "confidence": "observed",
+  "authority": "shipped-artifact",
+  "environment": null,
+  "limitations": [
+    "Inspection derives bounded static hypotheses and next probes; it does not execute the artifact or claim format-specific semantics.",
+    "Inventory covers root bytes only; child container entries were not examined."
+  ],
+  "relationship_coverage": null,
+  "locations": [],
+  "evidence_links": [
+    "ev_a19d8302cc1a18a8d630addfae020f01fd763684e40d1aedb755738d6f8fb3bf"
+  ],
+  "caller_input_path": "C:\\Users\\<user>\\AppData\\Local\\Temp\\opencode\\msi-admin\\Qwerty_x64\\PFiles\\Qwerty\\pake-qwerty.exe"
+}

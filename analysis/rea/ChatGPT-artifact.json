@@ -1,0 +1,225 @@
+{
+  "evidence_id": "ev_64a30900f38191d607b17fae5854042c4d7ae314a7b075d71f50408dad1f5d81",
+  "subject": {
+    "name": "pake-chatgpt.exe",
+    "digest": {
+      "sha256": "13477bf768ef5e1c8ab22317befdab6e3c71e35703289f801e261374760e09a7"
+    },
+    "local_path": "C:\\Users\\<user>\\AppData\\Local\\Temp\\opencode\\msi-admin\\ChatGPT_x64\\PFiles\\ChatGPT\\pake-chatgpt.exe",
+    "format": "pe",
+    "architecture": null
+  },
+  "provider": {
+    "id": "rea-artifact-graph",
+    "name": "REA safe artifact graph provider",
+    "version": "1"
+  },
+  "analysis_profile": null,
+  "predicate_type": "rea.analysis",
+  "operation": "inspect_artifact",
+  "parameters": {
+    "integrity_policy": "fail",
+    "input_path": "C:\\Users\\<user>\\AppData\\Local\\Temp\\opencode\\msi-admin\\ChatGPT_x64\\PFiles\\ChatGPT\\pake-chatgpt.exe"
+  },
+  "raw_result": null,
+  "normalized_result": {
+    "inspection_id": "ai_70949037541c6fff3b970be4ad717a4af42f617070aa16de846030342ab2d514",
+    "subject": {
+      "manifest_id": "agm_59e066bb32fa850fadde4b5139e9bc01e38e7ec5ef18e049bc4359a628d06cd9",
+      "root_artifact_id": "art_ece84dfe03673b1694d410d0d87c03ba2c4d84dbe986240f8a6b612530adc0ed",
+      "root_sha256": "13477bf768ef5e1c8ab22317befdab6e3c71e35703289f801e261374760e09a7",
+      "root_format": "pe"
+    },
+    "substeps": [
+      {
+        "substep_id": "ais_b081588476dac0ce7058865e09d7747c95b2c847972f3cbbaf075cea9fec11fc",
+        "operation": "inventory_artifact",
+        "status": "completed",
+        "evidence_id": "ev_9f7ffed8bbaa8b5a301fcec2ee3dc781a6b5f83e0997685f8d63c4d64ee48ec2",
+        "evidence": {
+          "evidence_id": "ev_9f7ffed8bbaa8b5a301fcec2ee3dc781a6b5f83e0997685f8d63c4d64ee48ec2",
+          "subject": {
+            "name": "pake-chatgpt.exe",
+            "digest": {
+              "sha256": "13477bf768ef5e1c8ab22317befdab6e3c71e35703289f801e261374760e09a7"
+            },
+            "local_path": "C:\\Users\\<user>\\AppData\\Local\\Temp\\opencode\\msi-admin\\ChatGPT_x64\\PFiles\\ChatGPT\\pake-chatgpt.exe",
+            "format": "pe",
+            "architecture": null
+          },
+          "provider": {
+            "id": "rea-artifact-graph",
+            "name": "REA safe artifact graph provider",
+            "version": "1"
+          },
+          "analysis_profile": null,
+          "predicate_type": "rea.analysis",
+          "operation": "inventory_artifact",
+          "parameters": {
+            "integrity_policy": "fail"
+          },
+          "raw_result": null,
+          "normalized_result": {
+            "manifest": {
+              "manifest_id": "agm_59e066bb32fa850fadde4b5139e9bc01e38e7ec5ef18e049bc4359a628d06cd9",
+              "root_artifact_id": "art_ece84dfe03673b1694d410d0d87c03ba2c4d84dbe986240f8a6b612530adc0ed",
+              "root_sha256": "13477bf768ef5e1c8ab22317befdab6e3c71e35703289f801e261374760e09a7",
+              "root_format": "pe",
+              "graph_sha256": "6c40fae86b871bc637d5336dddc0b86ce60f0f5f0d011ca207feeaad79b1504d",
+              "node_count": 1,
+              "occurrence_count": 1,
+              "edge_count": 0
+            },
+            "nodes": [
+              {
+                "artifact_id": "art_ece84dfe03673b1694d410d0d87c03ba2c4d84dbe986240f8a6b612530adc0ed",
+                "format": "pe",
+                "sha256": "13477bf768ef5e1c8ab22317befdab6e3c71e35703289f801e261374760e09a7",
+                "size": 8595456,
+                "media_type": null,
+                "architecture": null,
+                "content_state": "materialized",
+                "limitations": []
+              }
+            ],
+            "occurrences": [
+              {
+                "occurrence_id": "occ_f932b218b53fffa2113556ab64aa8b58446e0a21fc3edb08126ea1fccbefc806",
+                "artifact_id": "art_ece84dfe03673b1694d410d0d87c03ba2c4d84dbe986240f8a6b612530adc0ed",
+                "parent_occurrence_id": null,
+                "logical_path": ".",
+                "entry_kind": "file",
+                "artifact_kind": "executable",
+                "artifact_format": "pe",
+                "declared_size": 8595456,
+                "compressed_size": null,
+                "executable": true,
+                "encrypted": false,
+                "hash_status": "verified",
+                "source_location": null,
+                "limitations": []
+              }
+            ],
+            "edges": [],
+            "provenance": [],
+            "integrity_contradictions": [],
+            "coverage": {
+              "scope": "root",
+              "status": "complete"
+            },
+            "limitations": [
+              "Inventory covers root bytes only; child container entries were not examined."
+            ]
+          },
+          "confidence": "observed",
+          "authority": "shipped-artifact",
+          "environment": null,
+          "limitations": [
+            "Inventory covers root bytes only; child container entries were not examined."
+          ],
+          "relationship_coverage": null,
+          "locations": [],
+          "evidence_links": []
+        }
+      }
+    ],
+    "observations": [
+      {
+        "observation_id": "aio_daa9357eec25a05bcdbbdbce67c9cf308f966fded4b83587c12534d09307d286",
+        "kind": "root-manifest",
+        "subject": "art_ece84dfe03673b1694d410d0d87c03ba2c4d84dbe986240f8a6b612530adc0ed",
+        "value": {
+          "manifest_id": "agm_59e066bb32fa850fadde4b5139e9bc01e38e7ec5ef18e049bc4359a628d06cd9",
+          "root_artifact_id": "art_ece84dfe03673b1694d410d0d87c03ba2c4d84dbe986240f8a6b612530adc0ed",
+          "root_sha256": "13477bf768ef5e1c8ab22317befdab6e3c71e35703289f801e261374760e09a7",
+          "root_format": "pe",
+          "graph_sha256": "6c40fae86b871bc637d5336dddc0b86ce60f0f5f0d011ca207feeaad79b1504d",
+          "node_count": 1,
+          "occurrence_count": 1,
+          "edge_count": 0
+        },
+        "evidence_id": "ev_9f7ffed8bbaa8b5a301fcec2ee3dc781a6b5f83e0997685f8d63c4d64ee48ec2"
+      }
+    ],
+    "hypotheses": [
+      {
+        "hypothesis_id": "aih_8be3da5c248713059a33996562ddb768496b274aee33c0111b03c88a7610de59",
+        "statement": "The PE artifact may contain managed CLI metadata or native code; inventory bytes alone do not distinguish them.",
+        "confidence": "low",
+        "basis_evidence_ids": [
+          "ev_9f7ffed8bbaa8b5a301fcec2ee3dc781a6b5f83e0997685f8d63c4d64ee48ec2"
+        ],
+        "limitation": "Format classification proposes a bounded follow-up; it is not semantic proof."
+      }
+    ],
+    "contradictions": [],
+    "unexplored_branches": [
+      {
+        "branch_id": "aib_89be120b307abb233b0a7266769971d0bd3561cb88760b2afd539f8e88a80b5c",
+        "reason": "format-specific-analysis-required",
+        "detail": "inspect_managed_artifact was not run by provider-neutral artifact inspection.",
+        "next_probe": {
+          "operation": "inspect_managed_artifact",
+          "rationale": "Check execution-free CLI metadata before choosing a deep native provider.",
+          "authority": "managed-static-analysis"
+        },
+        "evidence_id": "ev_9f7ffed8bbaa8b5a301fcec2ee3dc781a6b5f83e0997685f8d63c4d64ee48ec2"
+      },
+      {
+        "branch_id": "aib_c7e12d924995fbf37bab0d66c01b35e17b03df454ff0c07d71e242ed14a2e83a",
+        "reason": "format-specific-analysis-required",
+        "detail": "open_binary was not run by provider-neutral artifact inspection.",
+        "next_probe": {
+          "operation": "open_binary",
+          "rationale": "Open as native code only when managed inspection reports a native or mixed boundary.",
+          "authority": "native-analysis-provider"
+        },
+        "evidence_id": "ev_9f7ffed8bbaa8b5a301fcec2ee3dc781a6b5f83e0997685f8d63c4d64ee48ec2"
+      }
+    ],
+    "next_probes": [
+      {
+        "operation": "inspect_managed_artifact",
+        "rationale": "Check execution-free CLI metadata before choosing a deep native provider.",
+        "authority": "managed-static-analysis"
+      },
+      {
+        "operation": "open_binary",
+        "rationale": "Open as native code only when managed inspection reports a native or mixed boundary.",
+        "authority": "native-analysis-provider"
+      }
+    ],
+    "coverage": {
+      "status": "complete-within-substeps",
+      "substeps_completed": 1,
+      "observations_retained": 1,
+      "observations_omitted": 0,
+      "hypotheses_retained": 1,
+      "hypotheses_omitted": 0,
+      "unexplored_branches_retained": 2,
+      "unexplored_branches_omitted": 0,
+      "next_probes_retained": 2,
+      "next_probes_omitted": 0
+    },
+    "evidence_links": [
+      "ev_9f7ffed8bbaa8b5a301fcec2ee3dc781a6b5f83e0997685f8d63c4d64ee48ec2"
+    ],
+    "limitations": [
+      "Inspection derives bounded static hypotheses and next probes; it does not execute the artifact or claim format-specific semantics.",
+      "Inventory covers root bytes only; child container entries were not examined."
+    ]
+  },
+  "confidence": "observed",
+  "authority": "shipped-artifact",
+  "environment": null,
+  "limitations": [
+    "Inspection derives bounded static hypotheses and next probes; it does not execute the artifact or claim format-specific semantics.",
+    "Inventory covers root bytes only; child container entries were not examined."
+  ],
+  "relationship_coverage": null,
+  "locations": [],
+  "evidence_links": [
+    "ev_9f7ffed8bbaa8b5a301fcec2ee3dc781a6b5f83e0997685f8d63c4d64ee48ec2"
+  ],
+  "caller_input_path": "C:\\Users\\<user>\\AppData\\Local\\Temp\\opencode\\msi-admin\\ChatGPT_x64\\PFiles\\ChatGPT\\pake-chatgpt.exe"
+}

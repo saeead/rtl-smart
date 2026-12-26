@@ -1,0 +1,1076 @@
+{
+  "evidence_id": "ev_54cc5bfbf7e4e8ac6a4a07a0775ac8b874d9fcfa8bc3d1404d0286486f40d4ed",
+  "subject": {
+    "name": "pake-deepseek.exe",
+    "digest": {
+      "sha256": "3e4481083a8996ae5369bc58d197a8f892f5cb8fd76186179e9d11509c7d5bde"
+    },
+    "local_path": "C:\\Users\\<user>\\AppData\\Local\\Temp\\opencode\\msi-admin\\DeepSeek_x64\\PFiles\\DeepSeek\\pake-deepseek.exe",
+    "format": "pe",
+    "architecture": "x86_64"
+  },
+  "provider": {
+    "id": "rea-pe-resources",
+    "name": "REA PE resource parser",
+    "version": "1"
+  },
+  "analysis_profile": null,
+  "predicate_type": "rea.analysis",
+  "operation": "inspect_pe_resources",
+  "parameters": {
+    "path": "C:\\Users\\<user>\\AppData\\Local\\Temp\\opencode\\msi-admin\\DeepSeek_x64\\PFiles\\DeepSeek\\pake-deepseek.exe",
+    "max_file_bytes": 67108864,
+    "max_entries": 16384
+  },
+  "raw_result": null,
+  "normalized_result": {
+    "artifact": {
+      "path": "C:\\Users\\<user>\\AppData\\Local\\Temp\\opencode\\msi-admin\\DeepSeek_x64\\PFiles\\DeepSeek\\pake-deepseek.exe",
+      "sha256": "3e4481083a8996ae5369bc58d197a8f892f5cb8fd76186179e9d11509c7d5bde",
+      "bytes": 8570880
+    },
+    "format": "pe32-plus",
+    "machine": 34404,
+    "directory": {
+      "rva": 8499200,
+      "location": {
+        "offset": 8477184,
+        "bytes": 39264
+      },
+      "data_directory_location": {
+        "offset": 408,
+        "bytes": 8
+      }
+    },
+    "directories": [
+      {
+        "path": [],
+        "entry_locations": [],
+        "location": {
+          "offset": 8477184,
+          "bytes": 48
+        },
+        "characteristics": 0,
+        "timestamp": 0,
+        "major_version": 0,
+        "minor_version": 0,
+        "named_entries": 0,
+        "id_entries": 4
+      },
+      {
+        "path": [
+          {
+            "kind": "id",
+            "id": 3
+          }
+        ],
+        "entry_locations": [
+          {
+            "offset": 8477200,
+            "bytes": 8
+          }
+        ],
+        "location": {
+          "offset": 8477232,
+          "bytes": 72
+        },
+        "characteristics": 0,
+        "timestamp": 0,
+        "major_version": 0,
+        "minor_version": 0,
+        "named_entries": 0,
+        "id_entries": 7
+      },
+      {
+        "path": [
+          {
+            "kind": "id",
+            "id": 3
+          },
+          {
+            "kind": "id",
+            "id": 1
+          }
+        ],
+        "entry_locations": [
+          {
+            "offset": 8477200,
+            "bytes": 8
+          },
+          {
+            "offset": 8477248,
+            "bytes": 8
+          }
+        ],
+        "location": {
+          "offset": 8477376,
+          "bytes": 24
+        },
+        "characteristics": 0,
+        "timestamp": 0,
+        "major_version": 0,
+        "minor_version": 0,
+        "named_entries": 0,
+        "id_entries": 1
+      },
+      {
+        "path": [
+          {
+            "kind": "id",
+            "id": 3
+          },
+          {
+            "kind": "id",
+            "id": 2
+          }
+        ],
+        "entry_locations": [
+          {
+            "offset": 8477200,
+            "bytes": 8
+          },
+          {
+            "offset": 8477256,
+            "bytes": 8
+          }
+        ],
+        "location": {
+          "offset": 8477400,
+          "bytes": 24
+        },
+        "characteristics": 0,
+        "timestamp": 0,
+        "major_version": 0,
+        "minor_version": 0,
+        "named_entries": 0,
+        "id_entries": 1
+      },
+      {
+        "path": [
+          {
+            "kind": "id",
+            "id": 3
+          },
+          {
+            "kind": "id",
+            "id": 3
+          }
+        ],
+        "entry_locations": [
+          {
+            "offset": 8477200,
+            "bytes": 8
+          },
+          {
+            "offset": 8477264,
+            "bytes": 8
+          }
+        ],
+        "location": {
+          "offset": 8477424,
+          "bytes": 24
+        },
+        "characteristics": 0,
+        "timestamp": 0,
+        "major_version": 0,
+        "minor_version": 0,
+        "named_entries": 0,
+        "id_entries": 1
+      },
+      {
+        "path": [
+          {
+            "kind": "id",
+            "id": 3
+          },
+          {
+            "kind": "id",
+            "id": 4
+          }
+        ],
+        "entry_locations": [
+          {
+            "offset": 8477200,
+            "bytes": 8
+          },
+          {
+            "offset": 8477272,
+            "bytes": 8
+          }
+        ],
+        "location": {
+          "offset": 8477448,
+          "bytes": 24
+        },
+        "characteristics": 0,
+        "timestamp": 0,
+        "major_version": 0,
+        "minor_version": 0,
+        "named_entries": 0,
+        "id_entries": 1
+      },
+      {
+        "path": [
+          {
+            "kind": "id",
+            "id": 3
+          },
+          {
+            "kind": "id",
+            "id": 5
+          }
+        ],
+        "entry_locations": [
+          {
+            "offset": 8477200,
+            "bytes": 8
+          },
+          {
+            "offset": 8477280,
+            "bytes": 8
+          }
+        ],
+        "location": {
+          "offset": 8477472,
+          "bytes": 24
+        },
+        "characteristics": 0,
+        "timestamp": 0,
+        "major_version": 0,
+        "minor_version": 0,
+        "named_entries": 0,
+        "id_entries": 1
+      },
+      {
+        "path": [
+          {
+            "kind": "id",
+            "id": 3
+          },
+          {
+            "kind": "id",
+            "id": 6
+          }
+        ],
+        "entry_locations": [
+          {
+            "offset": 8477200,
+            "bytes": 8
+          },
+          {
+            "offset": 8477288,
+            "bytes": 8
+          }
+        ],
+        "location": {
+          "offset": 8477496,
+          "bytes": 24
+        },
+        "characteristics": 0,
+        "timestamp": 0,
+        "major_version": 0,
+        "minor_version": 0,
+        "named_entries": 0,
+        "id_entries": 1
+      },
+      {
+        "path": [
+          {
+            "kind": "id",
+            "id": 3
+          },
+          {
+            "kind": "id",
+            "id": 7
+          }
+        ],
+        "entry_locations": [
+          {
+            "offset": 8477200,
+            "bytes": 8
+          },
+          {
+            "offset": 8477296,
+            "bytes": 8
+          }
+        ],
+        "location": {
+          "offset": 8477520,
+          "bytes": 24
+        },
+        "characteristics": 0,
+        "timestamp": 0,
+        "major_version": 0,
+        "minor_version": 0,
+        "named_entries": 0,
+        "id_entries": 1
+      },
+      {
+        "path": [
+          {
+            "kind": "id",
+            "id": 14
+          }
+        ],
+        "entry_locations": [
+          {
+            "offset": 8477208,
+            "bytes": 8
+          }
+        ],
+        "location": {
+          "offset": 8477304,
+          "bytes": 24
+        },
+        "characteristics": 0,
+        "timestamp": 0,
+        "major_version": 0,
+        "minor_version": 0,
+        "named_entries": 0,
+        "id_entries": 1
+      },
+      {
+        "path": [
+          {
+            "kind": "id",
+            "id": 14
+          },
+          {
+            "kind": "id",
+            "id": 32512
+          }
+        ],
+        "entry_locations": [
+          {
+            "offset": 8477208,
+            "bytes": 8
+          },
+          {
+            "offset": 8477320,
+            "bytes": 8
+          }
+        ],
+        "location": {
+          "offset": 8477544,
+          "bytes": 24
+        },
+        "characteristics": 0,
+        "timestamp": 0,
+        "major_version": 0,
+        "minor_version": 0,
+        "named_entries": 0,
+        "id_entries": 1
+      },
+      {
+        "path": [
+          {
+            "kind": "id",
+            "id": 16
+          }
+        ],
+        "entry_locations": [
+          {
+            "offset": 8477216,
+            "bytes": 8
+          }
+        ],
+        "location": {
+          "offset": 8477328,
+          "bytes": 24
+        },
+        "characteristics": 0,
+        "timestamp": 0,
+        "major_version": 0,
+        "minor_version": 0,
+        "named_entries": 0,
+        "id_entries": 1
+      },
+      {
+        "path": [
+          {
+            "kind": "id",
+            "id": 16
+          },
+          {
+            "kind": "id",
+            "id": 1
+          }
+        ],
+        "entry_locations": [
+          {
+            "offset": 8477216,
+            "bytes": 8
+          },
+          {
+            "offset": 8477344,
+            "bytes": 8
+          }
+        ],
+        "location": {
+          "offset": 8477568,
+          "bytes": 24
+        },
+        "characteristics": 0,
+        "timestamp": 0,
+        "major_version": 0,
+        "minor_version": 0,
+        "named_entries": 0,
+        "id_entries": 1
+      },
+      {
+        "path": [
+          {
+            "kind": "id",
+            "id": 24
+          }
+        ],
+        "entry_locations": [
+          {
+            "offset": 8477224,
+            "bytes": 8
+          }
+        ],
+        "location": {
+          "offset": 8477352,
+          "bytes": 24
+        },
+        "characteristics": 0,
+        "timestamp": 0,
+        "major_version": 0,
+        "minor_version": 0,
+        "named_entries": 0,
+        "id_entries": 1
+      },
+      {
+        "path": [
+          {
+            "kind": "id",
+            "id": 24
+          },
+          {
+            "kind": "id",
+            "id": 1
+          }
+        ],
+        "entry_locations": [
+          {
+            "offset": 8477224,
+            "bytes": 8
+          },
+          {
+            "offset": 8477368,
+            "bytes": 8
+          }
+        ],
+        "location": {
+          "offset": 8477592,
+          "bytes": 24
+        },
+        "characteristics": 0,
+        "timestamp": 0,
+        "major_version": 0,
+        "minor_version": 0,
+        "named_entries": 0,
+        "id_entries": 1
+      }
+    ],
+    "resources": [
+      {
+        "index": 0,
+        "type": {
+          "kind": "id",
+          "id": 3
+        },
+        "name": {
+          "kind": "id",
+          "id": 1
+        },
+        "language": {
+          "kind": "id",
+          "id": 1033
+        },
+        "entry_locations": [
+          {
+            "offset": 8477200,
+            "bytes": 8
+          },
+          {
+            "offset": 8477248,
+            "bytes": 8
+          },
+          {
+            "offset": 8477392,
+            "bytes": 8
+          }
+        ],
+        "data_entry_location": {
+          "offset": 8477616,
+          "bytes": 16
+        },
+        "code_page": 0,
+        "reserved": 0,
+        "payload": {
+          "rva": 8500264,
+          "location": {
+            "offset": 8478248,
+            "bytes": 20024
+          },
+          "sha256": "19ab1e83ba3f867640952729ad6f80947a1a5299355a6a6df8f092d65b4496df"
+        }
+      },
+      {
+        "index": 1,
+        "type": {
+          "kind": "id",
+          "id": 3
+        },
+        "name": {
+          "kind": "id",
+          "id": 2
+        },
+        "language": {
+          "kind": "id",
+          "id": 1033
+        },
+        "entry_locations": [
+          {
+            "offset": 8477200,
+            "bytes": 8
+          },
+          {
+            "offset": 8477256,
+            "bytes": 8
+          },
+          {
+            "offset": 8477416,
+            "bytes": 8
+          }
+        ],
+        "data_entry_location": {
+          "offset": 8477632,
+          "bytes": 16
+        },
+        "code_page": 0,
+        "reserved": 0,
+        "payload": {
+          "rva": 8520288,
+          "location": {
+            "offset": 8498272,
+            "bytes": 8236
+          },
+          "sha256": "b45239635c89264c3c061d9e411030b75e366e8f6151ba79665b333ea6467270"
+        }
+      },
+      {
+        "index": 2,
+        "type": {
+          "kind": "id",
+          "id": 3
+        },
+        "name": {
+          "kind": "id",
+          "id": 3
+        },
+        "language": {
+          "kind": "id",
+          "id": 1033
+        },
+        "entry_locations": [
+          {
+            "offset": 8477200,
+            "bytes": 8
+          },
+          {
+            "offset": 8477264,
+            "bytes": 8
+          },
+          {
+            "offset": 8477440,
+            "bytes": 8
+          }
+        ],
+        "data_entry_location": {
+          "offset": 8477648,
+          "bytes": 16
+        },
+        "code_page": 0,
+        "reserved": 0,
+        "payload": {
+          "rva": 8528528,
+          "location": {
+            "offset": 8506512,
+            "bytes": 3649
+          },
+          "sha256": "4c739ddb2a413b15985bde60b90b52b9889394e07d4274c37e5b2b4cb654348d"
+        }
+      },
+      {
+        "index": 3,
+        "type": {
+          "kind": "id",
+          "id": 3
+        },
+        "name": {
+          "kind": "id",
+          "id": 4
+        },
+        "language": {
+          "kind": "id",
+          "id": 1033
+        },
+        "entry_locations": [
+          {
+            "offset": 8477200,
+            "bytes": 8
+          },
+          {
+            "offset": 8477272,
+            "bytes": 8
+          },
+          {
+            "offset": 8477464,
+            "bytes": 8
+          }
+        ],
+        "data_entry_location": {
+          "offset": 8477664,
+          "bytes": 16
+        },
+        "code_page": 0,
+        "reserved": 0,
+        "payload": {
+          "rva": 8532184,
+          "location": {
+            "offset": 8510168,
+            "bytes": 2600
+          },
+          "sha256": "fc9e66cd625714be520c496e118d769f59e7c382d468a6fe4b56a444fb95756d"
+        }
+      },
+      {
+        "index": 4,
+        "type": {
+          "kind": "id",
+          "id": 3
+        },
+        "name": {
+          "kind": "id",
+          "id": 5
+        },
+        "language": {
+          "kind": "id",
+          "id": 1033
+        },
+        "entry_locations": [
+          {
+            "offset": 8477200,
+            "bytes": 8
+          },
+          {
+            "offset": 8477280,
+            "bytes": 8
+          },
+          {
+            "offset": 8477488,
+            "bytes": 8
+          }
+        ],
+        "data_entry_location": {
+          "offset": 8477680,
+          "bytes": 16
+        },
+        "code_page": 0,
+        "reserved": 0,
+        "payload": {
+          "rva": 8534784,
+          "location": {
+            "offset": 8512768,
+            "bytes": 1571
+          },
+          "sha256": "951338248a0e56da55ef6f57e4c6dceb5eeec19a62f0f1d6c9ff58ff5b859ca3"
+        }
+      },
+      {
+        "index": 5,
+        "type": {
+          "kind": "id",
+          "id": 3
+        },
+        "name": {
+          "kind": "id",
+          "id": 6
+        },
+        "language": {
+          "kind": "id",
+          "id": 1033
+        },
+        "entry_locations": [
+          {
+            "offset": 8477200,
+            "bytes": 8
+          },
+          {
+            "offset": 8477288,
+            "bytes": 8
+          },
+          {
+            "offset": 8477512,
+            "bytes": 8
+          }
+        ],
+        "data_entry_location": {
+          "offset": 8477696,
+          "bytes": 16
+        },
+        "code_page": 0,
+        "reserved": 0,
+        "payload": {
+          "rva": 8536360,
+          "location": {
+            "offset": 8514344,
+            "bytes": 1054
+          },
+          "sha256": "4a14be879cfe549b66fda6bf8baccc7be8447c72bf048c480f86993b66ee086c"
+        }
+      },
+      {
+        "index": 6,
+        "type": {
+          "kind": "id",
+          "id": 3
+        },
+        "name": {
+          "kind": "id",
+          "id": 7
+        },
+        "language": {
+          "kind": "id",
+          "id": 1033
+        },
+        "entry_locations": [
+          {
+            "offset": 8477200,
+            "bytes": 8
+          },
+          {
+            "offset": 8477296,
+            "bytes": 8
+          },
+          {
+            "offset": 8477536,
+            "bytes": 8
+          }
+        ],
+        "data_entry_location": {
+          "offset": 8477712,
+          "bytes": 16
+        },
+        "code_page": 0,
+        "reserved": 0,
+        "payload": {
+          "rva": 8537416,
+          "location": {
+            "offset": 8515400,
+            "bytes": 607
+          },
+          "sha256": "7af862ae6238fea32dbe18a4d0a7c30d8051914565be50c88079e5233020307a"
+        }
+      },
+      {
+        "index": 7,
+        "type": {
+          "kind": "id",
+          "id": 14
+        },
+        "name": {
+          "kind": "id",
+          "id": 32512
+        },
+        "language": {
+          "kind": "id",
+          "id": 1033
+        },
+        "entry_locations": [
+          {
+            "offset": 8477208,
+            "bytes": 8
+          },
+          {
+            "offset": 8477320,
+            "bytes": 8
+          },
+          {
+            "offset": 8477560,
+            "bytes": 8
+          }
+        ],
+        "data_entry_location": {
+          "offset": 8477728,
+          "bytes": 16
+        },
+        "code_page": 0,
+        "reserved": 0,
+        "payload": {
+          "rva": 8538024,
+          "location": {
+            "offset": 8516008,
+            "bytes": 104
+          },
+          "sha256": "2b3d7700741756e3842b351b8d2af2bb23aa52c526397e3a3c6b68452ebc9c5f"
+        }
+      },
+      {
+        "index": 8,
+        "type": {
+          "kind": "id",
+          "id": 16
+        },
+        "name": {
+          "kind": "id",
+          "id": 1
+        },
+        "language": {
+          "kind": "id",
+          "id": 1033
+        },
+        "entry_locations": [
+          {
+            "offset": 8477216,
+            "bytes": 8
+          },
+          {
+            "offset": 8477344,
+            "bytes": 8
+          },
+          {
+            "offset": 8477584,
+            "bytes": 8
+          }
+        ],
+        "data_entry_location": {
+          "offset": 8477744,
+          "bytes": 16
+        },
+        "code_page": 0,
+        "reserved": 0,
+        "payload": {
+          "rva": 8499792,
+          "location": {
+            "offset": 8477776,
+            "bytes": 468
+          },
+          "sha256": "26bccc2755d4f40645991ac8d98adba5def17e74e6d944d3653c9b987e1d11a7"
+        }
+      },
+      {
+        "index": 9,
+        "type": {
+          "kind": "id",
+          "id": 24
+        },
+        "name": {
+          "kind": "id",
+          "id": 1
+        },
+        "language": {
+          "kind": "id",
+          "id": 1033
+        },
+        "entry_locations": [
+          {
+            "offset": 8477224,
+            "bytes": 8
+          },
+          {
+            "offset": 8477368,
+            "bytes": 8
+          },
+          {
+            "offset": 8477608,
+            "bytes": 8
+          }
+        ],
+        "data_entry_location": {
+          "offset": 8477760,
+          "bytes": 16
+        },
+        "code_page": 0,
+        "reserved": 0,
+        "payload": {
+          "rva": 8538128,
+          "location": {
+            "offset": 8516112,
+            "bytes": 334
+          },
+          "sha256": "b1cb832f790c153aa0e9a66f76e75460263cf1d41971d2dbcc9a4d87ec18b7d8"
+        }
+      }
+    ],
+    "icon_groups": [
+      {
+        "resource_index": 7,
+        "images": [
+          {
+            "location": {
+              "offset": 8516014,
+              "bytes": 14
+            },
+            "width": 0,
+            "height": 0,
+            "color_count": 0,
+            "reserved": 0,
+            "planes": 1,
+            "bit_count": 32,
+            "declared_bytes": 20024,
+            "resource_id": 1,
+            "candidate_resource_indices": [
+              0
+            ],
+            "same_language_resource_index": 0,
+            "size_matches": true
+          },
+          {
+            "location": {
+              "offset": 8516028,
+              "bytes": 14
+            },
+            "width": 128,
+            "height": 128,
+            "color_count": 0,
+            "reserved": 0,
+            "planes": 1,
+            "bit_count": 32,
+            "declared_bytes": 8236,
+            "resource_id": 2,
+            "candidate_resource_indices": [
+              1
+            ],
+            "same_language_resource_index": 1,
+            "size_matches": true
+          },
+          {
+            "location": {
+              "offset": 8516042,
+              "bytes": 14
+            },
+            "width": 64,
+            "height": 64,
+            "color_count": 0,
+            "reserved": 0,
+            "planes": 1,
+            "bit_count": 32,
+            "declared_bytes": 3649,
+            "resource_id": 3,
+            "candidate_resource_indices": [
+              2
+            ],
+            "same_language_resource_index": 2,
+            "size_matches": true
+          },
+          {
+            "location": {
+              "offset": 8516056,
+              "bytes": 14
+            },
+            "width": 48,
+            "height": 48,
+            "color_count": 0,
+            "reserved": 0,
+            "planes": 1,
+            "bit_count": 32,
+            "declared_bytes": 2600,
+            "resource_id": 4,
+            "candidate_resource_indices": [
+              3
+            ],
+            "same_language_resource_index": 3,
+            "size_matches": true
+          },
+          {
+            "location": {
+              "offset": 8516070,
+              "bytes": 14
+            },
+            "width": 32,
+            "height": 32,
+            "color_count": 0,
+            "reserved": 0,
+            "planes": 1,
+            "bit_count": 32,
+            "declared_bytes": 1571,
+            "resource_id": 5,
+            "candidate_resource_indices": [
+              4
+            ],
+            "same_language_resource_index": 4,
+            "size_matches": true
+          },
+          {
+            "location": {
+              "offset": 8516084,
+              "bytes": 14
+            },
+            "width": 24,
+            "height": 24,
+            "color_count": 0,
+            "reserved": 0,
+            "planes": 1,
+            "bit_count": 32,
+            "declared_bytes": 1054,
+            "resource_id": 6,
+            "candidate_resource_indices": [
+              5
+            ],
+            "same_language_resource_index": 5,
+            "size_matches": true
+          },
+          {
+            "location": {
+              "offset": 8516098,
+              "bytes": 14
+            },
+            "width": 16,
+            "height": 16,
+            "color_count": 0,
+            "reserved": 0,
+            "planes": 1,
+            "bit_count": 32,
+            "declared_bytes": 607,
+            "resource_id": 7,
+            "candidate_resource_indices": [
+              6
+            ],
+            "same_language_resource_index": 6,
+            "size_matches": true
+          }
+        ]
+      }
+    ],
+    "coverage": {
+      "status": "complete",
+      "examined_entries": 24,
+      "resources": 10
+    },
+    "limitations": [
+      "Static PE32/PE32+ type/name/language resource inventory; payloads other than RT_GROUP_ICON remain opaque.",
+      "Icon candidates are resource-table relationships. Language fallback, image decoding and actual shell/window loading are not observed.",
+      "Exact shared byte ranges are retained; non-identical overlapping resource structures or payloads are rejected."
+    ]
+  },
+  "confidence": "observed",
+  "authority": "shipped-artifact",
+  "environment": null,
+  "limitations": [
+    "Static PE32/PE32+ type/name/language resource inventory; payloads other than RT_GROUP_ICON remain opaque.",
+    "Icon candidates are resource-table relationships. Language fallback, image decoding and actual shell/window loading are not observed.",
+    "Exact shared byte ranges are retained; non-identical overlapping resource structures or payloads are rejected."
+  ],
+  "relationship_coverage": null,
+  "locations": [
+    {
+      "kind": "artifact-path",
+      "path": "C:\\Users\\<user>\\AppData\\Local\\Temp\\opencode\\msi-admin\\DeepSeek_x64\\PFiles\\DeepSeek\\pake-deepseek.exe"
+    }
+  ],
+  "evidence_links": []
+}

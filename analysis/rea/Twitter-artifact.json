@@ -1,0 +1,225 @@
+{
+  "evidence_id": "ev_2894a796cdf40e3c6db8214076e194efd9f3b80d1509848f0f62ce2962366d75",
+  "subject": {
+    "name": "pake-twitter.exe",
+    "digest": {
+      "sha256": "278328a74e8fe960fd7ffeb785addf206eb389cef1c951bbd82c56392ef571a2"
+    },
+    "local_path": "C:\\Users\\<user>\\AppData\\Local\\Temp\\opencode\\msi-admin\\Twitter_x64\\PFiles\\Twitter\\pake-twitter.exe",
+    "format": "pe",
+    "architecture": null
+  },
+  "provider": {
+    "id": "rea-artifact-graph",
+    "name": "REA safe artifact graph provider",
+    "version": "1"
+  },
+  "analysis_profile": null,
+  "predicate_type": "rea.analysis",
+  "operation": "inspect_artifact",
+  "parameters": {
+    "integrity_policy": "fail",
+    "input_path": "C:\\Users\\<user>\\AppData\\Local\\Temp\\opencode\\msi-admin\\Twitter_x64\\PFiles\\Twitter\\pake-twitter.exe"
+  },
+  "raw_result": null,
+  "normalized_result": {
+    "inspection_id": "ai_c1794c198b21fe1837eb3f5132854e3a0555b588cd19cd2afab9fc5c399092da",
+    "subject": {
+      "manifest_id": "agm_55d9cae2f00b3e39dca5c784b9f4f0bfee2f9a7e0e1a14155f5cf5e4eb3c9189",
+      "root_artifact_id": "art_d99823d2655c57fc15eaf4d72fd774425e01fa00fc9927347a6180fbb27e4246",
+      "root_sha256": "278328a74e8fe960fd7ffeb785addf206eb389cef1c951bbd82c56392ef571a2",
+      "root_format": "pe"
+    },
+    "substeps": [
+      {
+        "substep_id": "ais_b0ce61be1cc99af318d41c0e8351ec7e8cf278c69a5cd26a813a02f38c6192a7",
+        "operation": "inventory_artifact",
+        "status": "completed",
+        "evidence_id": "ev_dfc87bdd07a60749ec949a50c207c9a555b7d885b926d7f9091ac2bada50533f",
+        "evidence": {
+          "evidence_id": "ev_dfc87bdd07a60749ec949a50c207c9a555b7d885b926d7f9091ac2bada50533f",
+          "subject": {
+            "name": "pake-twitter.exe",
+            "digest": {
+              "sha256": "278328a74e8fe960fd7ffeb785addf206eb389cef1c951bbd82c56392ef571a2"
+            },
+            "local_path": "C:\\Users\\<user>\\AppData\\Local\\Temp\\opencode\\msi-admin\\Twitter_x64\\PFiles\\Twitter\\pake-twitter.exe",
+            "format": "pe",
+            "architecture": null
+          },
+          "provider": {
+            "id": "rea-artifact-graph",
+            "name": "REA safe artifact graph provider",
+            "version": "1"
+          },
+          "analysis_profile": null,
+          "predicate_type": "rea.analysis",
+          "operation": "inventory_artifact",
+          "parameters": {
+            "integrity_policy": "fail"
+          },
+          "raw_result": null,
+          "normalized_result": {
+            "manifest": {
+              "manifest_id": "agm_55d9cae2f00b3e39dca5c784b9f4f0bfee2f9a7e0e1a14155f5cf5e4eb3c9189",
+              "root_artifact_id": "art_d99823d2655c57fc15eaf4d72fd774425e01fa00fc9927347a6180fbb27e4246",
+              "root_sha256": "278328a74e8fe960fd7ffeb785addf206eb389cef1c951bbd82c56392ef571a2",
+              "root_format": "pe",
+              "graph_sha256": "77f555bf84860cc4bc516b046a455cc1d53f8944510028141db2b521b305668e",
+              "node_count": 1,
+              "occurrence_count": 1,
+              "edge_count": 0
+            },
+            "nodes": [
+              {
+                "artifact_id": "art_d99823d2655c57fc15eaf4d72fd774425e01fa00fc9927347a6180fbb27e4246",
+                "format": "pe",
+                "sha256": "278328a74e8fe960fd7ffeb785addf206eb389cef1c951bbd82c56392ef571a2",
+                "size": 8564224,
+                "media_type": null,
+                "architecture": null,
+                "content_state": "materialized",
+                "limitations": []
+              }
+            ],
+            "occurrences": [
+              {
+                "occurrence_id": "occ_33dc8701d28b40c2c1bd91e6d77f73db802349afd58dcb2daa2582aaecb9d676",
+                "artifact_id": "art_d99823d2655c57fc15eaf4d72fd774425e01fa00fc9927347a6180fbb27e4246",
+                "parent_occurrence_id": null,
+                "logical_path": ".",
+                "entry_kind": "file",
+                "artifact_kind": "executable",
+                "artifact_format": "pe",
+                "declared_size": 8564224,
+                "compressed_size": null,
+                "executable": true,
+                "encrypted": false,
+                "hash_status": "verified",
+                "source_location": null,
+                "limitations": []
+              }
+            ],
+            "edges": [],
+            "provenance": [],
+            "integrity_contradictions": [],
+            "coverage": {
+              "scope": "root",
+              "status": "complete"
+            },
+            "limitations": [
+              "Inventory covers root bytes only; child container entries were not examined."
+            ]
+          },
+          "confidence": "observed",
+          "authority": "shipped-artifact",
+          "environment": null,
+          "limitations": [
+            "Inventory covers root bytes only; child container entries were not examined."
+          ],
+          "relationship_coverage": null,
+          "locations": [],
+          "evidence_links": []
+        }
+      }
+    ],
+    "observations": [
+      {
+        "observation_id": "aio_1a515f9b6e768ed0c10543bcabff4435d263383a66e9e94d3c4d485c1e5c5744",
+        "kind": "root-manifest",
+        "subject": "art_d99823d2655c57fc15eaf4d72fd774425e01fa00fc9927347a6180fbb27e4246",
+        "value": {
+          "manifest_id": "agm_55d9cae2f00b3e39dca5c784b9f4f0bfee2f9a7e0e1a14155f5cf5e4eb3c9189",
+          "root_artifact_id": "art_d99823d2655c57fc15eaf4d72fd774425e01fa00fc9927347a6180fbb27e4246",
+          "root_sha256": "278328a74e8fe960fd7ffeb785addf206eb389cef1c951bbd82c56392ef571a2",
+          "root_format": "pe",
+          "graph_sha256": "77f555bf84860cc4bc516b046a455cc1d53f8944510028141db2b521b305668e",
+          "node_count": 1,
+          "occurrence_count": 1,
+          "edge_count": 0
+        },
+        "evidence_id": "ev_dfc87bdd07a60749ec949a50c207c9a555b7d885b926d7f9091ac2bada50533f"
+      }
+    ],
+    "hypotheses": [
+      {
+        "hypothesis_id": "aih_80542aa99cda10ebc31cf10238decd9cc145d0e2c9b9de3ca26b41cf831946ff",
+        "statement": "The PE artifact may contain managed CLI metadata or native code; inventory bytes alone do not distinguish them.",
+        "confidence": "low",
+        "basis_evidence_ids": [
+          "ev_dfc87bdd07a60749ec949a50c207c9a555b7d885b926d7f9091ac2bada50533f"
+        ],
+        "limitation": "Format classification proposes a bounded follow-up; it is not semantic proof."
+      }
+    ],
+    "contradictions": [],
+    "unexplored_branches": [
+      {
+        "branch_id": "aib_de89305555beb9ea35b89a95570acf5eebc16881efc6db5e070b4d201348ddc0",
+        "reason": "format-specific-analysis-required",
+        "detail": "inspect_managed_artifact was not run by provider-neutral artifact inspection.",
+        "next_probe": {
+          "operation": "inspect_managed_artifact",
+          "rationale": "Check execution-free CLI metadata before choosing a deep native provider.",
+          "authority": "managed-static-analysis"
+        },
+        "evidence_id": "ev_dfc87bdd07a60749ec949a50c207c9a555b7d885b926d7f9091ac2bada50533f"
+      },
+      {
+        "branch_id": "aib_b118ff585f3a77b7c6b2d8cf4d16f5c473ea965a06729e6ee020453903558a2a",
+        "reason": "format-specific-analysis-required",
+        "detail": "open_binary was not run by provider-neutral artifact inspection.",
+        "next_probe": {
+          "operation": "open_binary",
+          "rationale": "Open as native code only when managed inspection reports a native or mixed boundary.",
+          "authority": "native-analysis-provider"
+        },
+        "evidence_id": "ev_dfc87bdd07a60749ec949a50c207c9a555b7d885b926d7f9091ac2bada50533f"
+      }
+    ],
+    "next_probes": [
+      {
+        "operation": "inspect_managed_artifact",
+        "rationale": "Check execution-free CLI metadata before choosing a deep native provider.",
+        "authority": "managed-static-analysis"
+      },
+      {
+        "operation": "open_binary",
+        "rationale": "Open as native code only when managed inspection reports a native or mixed boundary.",
+        "authority": "native-analysis-provider"
+      }
+    ],
+    "coverage": {
+      "status": "complete-within-substeps",
+      "substeps_completed": 1,
+      "observations_retained": 1,
+      "observations_omitted": 0,
+      "hypotheses_retained": 1,
+      "hypotheses_omitted": 0,
+      "unexplored_branches_retained": 2,
+      "unexplored_branches_omitted": 0,
+      "next_probes_retained": 2,
+      "next_probes_omitted": 0
+    },
+    "evidence_links": [
+      "ev_dfc87bdd07a60749ec949a50c207c9a555b7d885b926d7f9091ac2bada50533f"
+    ],
+    "limitations": [
+      "Inspection derives bounded static hypotheses and next probes; it does not execute the artifact or claim format-specific semantics.",
+      "Inventory covers root bytes only; child container entries were not examined."
+    ]
+  },
+  "confidence": "observed",
+  "authority": "shipped-artifact",
+  "environment": null,
+  "limitations": [
+    "Inspection derives bounded static hypotheses and next probes; it does not execute the artifact or claim format-specific semantics.",
+    "Inventory covers root bytes only; child container entries were not examined."
+  ],
+  "relationship_coverage": null,
+  "locations": [],
+  "evidence_links": [
+    "ev_dfc87bdd07a60749ec949a50c207c9a555b7d885b926d7f9091ac2bada50533f"
+  ],
+  "caller_input_path": "C:\\Users\\<user>\\AppData\\Local\\Temp\\opencode\\msi-admin\\Twitter_x64\\PFiles\\Twitter\\pake-twitter.exe"
+}

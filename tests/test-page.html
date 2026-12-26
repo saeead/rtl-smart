@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>RTL Smart Engine - test page</title>
+<style>
+  body { font-family: Tahoma, "Segoe UI", sans-serif; font-size: 16px; margin: 20px auto; max-width: 860px; line-height: 1.7; }
+  .case { border-bottom: 1px dashed #ccc; padding: 6px 0; }
+  .box { width: 100%; background: #f7f7f7; }
+  .half { width: 50%; }
+  #flexrow { gap: 12px; }
+</style>
+</head>
+<body>
+<h1 id="page-title">RTL Smart Engine test page</h1>
+
+<div class="case"><p id="fa">سلام دنیا، این یک متن فارسی است.</p></div>
+<div class="case"><p id="en">Hello world, this is pure English text.</p></div>
+<div class="case"><p id="mix-fa">ChatGPT برای من کد پایتون بنویس</p></div>
+<div class="case"><p id="mix-q">ChatGPT چیست؟</p></div>
+<div class="case"><p id="mix-en">I traveled to تهران last year and it was great.</p></div>
+<div class="case"><p id="mix-fa2">سلام <strong id="strong-en">ChatGPT</strong> عزیز، حال شما چطور است؟</p></div>
+<div class="case"><h2 id="center" style="text-align:center">عنوان فارسی وسط</h2></div>
+<div class="case"><p id="force-left" style="text-align:left">متن فارسی با چپ اجباری</p></div>
+<div class="case"><p id="justify" style="text-align:justify">این یک پاراگراف فارسی طولانی است که برای آزمایش حالت تراز شدن دو طرفه باید به اندازه کافی طولانی باشد تا در چند خط قرار بگیرد و ببینیم که جهت متن درست است و تراز هم حفظ شده است.</p></div>
+<div class="case"><div id="flexrow" style="display:flex"><span id="fr1">سلام دنیا</span><span id="fr2">English only</span></div></div>
+<div class="case">
+  <ul>
+    <li id="li1">متن فارسی آیتم
+      <ul>
+        <li id="li1a">English sub item</li>
+        <li id="li1b">زیرآیتم فارسی</li>
+      </ul>
+    </li>
+  </ul>
+</div>
+<div class="case">
+  <ul id="list-fa" style="padding-left:18px;padding-right:0">
+    <li id="list-fa-1"><p>آیتم فارسی یک</p></li>
+    <li id="list-fa-2"><p>آیتم فارسی دو</p></li>
+  </ul>
+</div>
+<div class="case">
+  <ul id="list-en" style="padding-left:18px;padding-right:0">
+    <li id="list-en-1"><p>English item one</p></li>
+  </ul>
+</div>
+<div class="case">
+  <ul id="list-mixed" style="padding-left:18px;padding-right:0">
+    <li id="list-mixed-fa"><p>آیتم فارسی</p></li>
+    <li id="list-mixed-en"><p>English item</p></li>
+  </ul>
+</div>
+<div class="case">
+  <ul id="list-nested" style="padding-left:18px;padding-right:0">
+    <li id="list-nested-fa"><p>آیتم فارسی والد</p>
+      <ul id="list-nested-in" style="padding-left:18px;padding-right:0">
+        <li id="list-nested-en"><p>English sub item</p></li>
+      </ul>
+    </li>
+  </ul>
+</div>
+<div class="case">
+  <table id="tbl" border="1">
+    <tr><td id="td1">سلام سلول</td><td id="td2">Cell English</td></tr>
+  </table>
+</div>
+<div class="case"><input id="in1" class="box" value="سلام دنیا"></div>
+<div class="case"><input id="in2" class="box" value="Hello world"></div>
+<div class="case"><textarea id="ta1" class="box">سلام از تکست‌اریا</textarea></div>
+<div class="case"><textarea id="ta2" class="box">English textarea</textarea></div>
+<div class="case"><div id="ce" contenteditable="true" class="box">متن قابل ویرایش فارسی</div></div>
+<div class="case" id="rp" dir="rtl">
+  <p id="rp-en" class="box">English paragraph inside an RTL container.</p>
+  <p id="rp-fa">پاراگراف فارسی داخل ظرف راست‌چین</p>
+</div>
+<div class="case"><pre id="pre1">const x = "سلام دنیا";</pre></div>
+<div class="case"><p id="neutral">12345 !!! ---</p></div>
+<div class="case"><p id="hidden-fa" style="display:none">متن فارسی مخفی</p></div>
+<div class="case"><div id="shadow-host"></div></div>
+<div class="case"><p id="dyn-anchor">Anchor</p></div>
+<div class="case"><p id="center-fa" style="text-align:center">متن فارسی وسط‌چین</p></div>
+<div class="case"><p id="btn-wrap"><button id="btn1" type="button">ارسال پیام</button></p></div>
+
+<script>
+  // shadow DOM case
+  (function () {
+    var host = document.getElementById('shadow-host');
+    var sr = host.attachShadow({ mode: 'open' });
+    sr.innerHTML = '<p id="sh-fa" style="margin:0">سلام از شدو دام</p><p id="sh-en" style="margin:0">Hello from shadow DOM</p>';
+  })();
+
+  function physicalSide(el) {
+    var range = document.createRange();
+    range.selectNodeContents(el);
+    var rects = Array.from(range.getClientRects()).filter(function (r) { return r.width > 0 && r.height > 0; });
+    if (!rects.length) return 'none';
+    var er = el.getBoundingClientRect();
+    var first = rects[0];
+    var textCenter = first.left + first.width / 2;
+    var elCenter = er.left + er.width / 2;
+    if (Math.abs(textCenter - elCenter) < el.clientWidth * 0.08) return 'center';
+    return textCenter > elCenter ? 'right' : 'left';
+  }
+
+  function snap(sel) {
+    var el = document.querySelector(sel);
+    if (!el) return { missing: true };
+    var cs = getComputedStyle(el);
+    return {
+      dir: cs.direction,
+      dirAttr: el.getAttribute('dir'),
+      marker: el.getAttribute('data-rtl-smart'),
+      alignAttr: el.getAttribute('data-rtl-smart-align'),
+      textAlign: cs.textAlign,
+      side: physicalSide(el)
+    };
+  }
+
+  window.runChecks = async function () {
+    var results = {};
+    var cases = {
+      'fa': { dir: 'rtl', side: 'right', marker: 'rtl' },
+      'en': { dir: 'ltr', side: 'left', marker: null },
+      'mix-fa': { dir: 'rtl', side: 'right', marker: 'rtl' },
+      'mix-q': { dir: 'rtl', side: 'right', marker: 'rtl' },
+      'mix-en': { dir: 'ltr', side: 'left', marker: null },
+      'mix-fa2': { dir: 'rtl', side: 'right', marker: 'rtl' },
+      'strong-en': { dir: 'ltr', marker: 'ltr' },
+      'center': { dir: 'rtl', side: 'center', marker: 'rtl' },
+      'force-left': { dir: 'rtl', side: 'right', marker: 'rtl' },
+      'justify': { dir: 'rtl', marker: 'rtl' },
+      'fr1': { dir: 'rtl', marker: 'rtl' },
+      'fr2': { dir: 'ltr', marker: null },
+      'li1': { dir: 'rtl', side: 'right' },
+      'li1a': { dir: 'ltr', marker: 'ltr' },
+      'li1b': { dir: 'rtl', side: 'right' },
+      'td1': { dir: 'rtl', marker: 'rtl' },
+      'td2': { dir: 'ltr', marker: null },
+      'in1': { dir: 'rtl', marker: 'rtl' },
+      'in2': { dir: 'ltr', marker: null },
+      'ta1': { dir: 'rtl', marker: 'rtl' },
+      'ta2': { dir: 'ltr', marker: null },
+      'ce': { dir: 'rtl', marker: 'rtl' },
+      'rp-en': { dir: 'ltr', side: 'left', marker: 'ltr' },
+      'rp-fa': { dir: 'rtl', side: 'right' },
+      'neutral': { dir: 'ltr', marker: null },
+      'dyn-anchor': { dir: 'ltr', marker: null },
+      'center-fa': { dir: 'rtl', side: 'center', marker: 'rtl' },
+      'btn1': { dir: 'rtl', marker: 'rtl' }
+    };
+    for (var sel in cases) {
+      var got = snap('#' + sel);
+      var exp = cases[sel];
+      var pass = true;
+      var fails = [];
+      for (var k in exp) {
+        if (got[k] !== exp[k]) { pass = false; fails.push(k + ': got ' + got[k] + ' want ' + exp[k]); }
+      }
+      results[sel] = { pass: pass, fails: fails, got: got };
+    }
+
+    // pre/code must be left untouched
+    results['pre1'] = { pass: !document.getElementById('pre1').hasAttribute('data-rtl-smart'), got: snap('#pre1') };
+
+    // flex row order must be preserved
+    var fr1 = document.getElementById('fr1').getBoundingClientRect();
+    var fr2 = document.getElementById('fr2').getBoundingClientRect();
+    results['flex-order'] = { pass: fr1.left < fr2.left, got: { fr1Left: fr1.left, fr2Left: fr2.left } };
+
+    // table cell order must be preserved
+    var td1 = document.getElementById('td1').getBoundingClientRect();
+    var td2 = document.getElementById('td2').getBoundingClientRect();
+    results['table-order'] = { pass: td1.left < td2.left, got: { td1Left: td1.left, td2Left: td2.left } };
+
+    // list markers: li/ul direction must follow the item text (block children like <p> included)
+    function listSnap(sel) {
+      var el = document.querySelector(sel);
+      var cs = getComputedStyle(el);
+      return { dir: cs.direction, marker: el.getAttribute('data-rtl-smart'), list: el.getAttribute('data-rtl-smart-list'), pl: cs.paddingLeft, pr: cs.paddingRight };
+    }
+    var lf = listSnap('#list-fa');
+    var lf1 = listSnap('#list-fa-1');
+    var le = listSnap('#list-en');
+    var le1 = listSnap('#list-en-1');
+    results['list-fa'] = { pass: lf.dir === 'rtl' && lf.marker === 'rtl' && lf.list === 'rtl' && lf.pl === '0px' && lf.pr === '18px' && lf1.dir === 'rtl', got: { ul: lf, li: lf1 } };
+    results['list-en'] = { pass: le.dir === 'ltr' && le.marker === null && le.pl === '18px' && le.pr === '0px' && le1.dir === 'ltr', got: { ul: le, li: le1 } };
+    var lm = listSnap('#list-mixed');
+    var lmf = listSnap('#list-mixed-fa');
+    var lme = listSnap('#list-mixed-en');
+    results['list-mixed'] = { pass: lm.dir === 'rtl' && lmf.dir === 'rtl' && lme.dir === 'ltr' && lme.marker === 'ltr', got: { ul: lm, fa: lmf, en: lme } };
+    var ln = listSnap('#list-nested');
+    var lnf = listSnap('#list-nested-fa');
+    var lni = listSnap('#list-nested-in');
+    var lne = listSnap('#list-nested-en');
+    results['list-nested'] = { pass: ln.dir === 'rtl' && lnf.dir === 'rtl' && lni.dir === 'ltr' && lni.marker === 'ltr' && lne.dir === 'ltr' && lne.marker === null, got: { outer: ln, outerLi: lnf, inner: lni, innerLi: lne } };
+
+    // dynamic list: text change flips the list and restores padding; adding an item updates the list
+    var lfP1 = document.querySelector('#list-fa-1 p');
+    var lfP2 = document.querySelector('#list-fa-2 p');
+    lfP1.textContent = 'English item one';
+    lfP2.textContent = 'English item two';
+    await new Promise(function (r) { setTimeout(r, 30); });
+    var ld1 = listSnap('#list-fa');
+    lfP1.textContent = 'آیتم فارسی یک';
+    lfP2.textContent = 'آیتم فارسی دو';
+    await new Promise(function (r) { setTimeout(r, 30); });
+    var ld2 = listSnap('#list-fa');
+    var dynUl = document.createElement('ul');
+    dynUl.id = 'dyn-list';
+    dynUl.style.paddingLeft = '18px';
+    dynUl.style.paddingRight = '0px';
+    var dynLi = document.createElement('li');
+    dynLi.innerHTML = '<p>آیتم افزوده‌شده فارسی</p>';
+    dynUl.appendChild(dynLi);
+    document.getElementById('dyn-anchor').after(dynUl);
+    await new Promise(function (r) { setTimeout(r, 30); });
+    var ld3 = listSnap('#dyn-list');
+    var ld4 = listSnap('#dyn-list li');
+    results['list-dynamic'] = {
+      pass: ld1.dir === 'ltr' && ld1.pl === '18px' && ld1.pr === '0px' && ld2.dir === 'rtl' && ld2.pl === '0px' && ld2.pr === '18px' && ld3.dir === 'rtl' && ld3.pl === '0px' && ld3.pr === '18px' && ld4.dir === 'rtl',
+      got: { toEn: ld1, backFa: ld2, addedUl: ld3, addedLi: ld4 }
+    };
+
+    // shadow DOM
+    var sr = document.getElementById('shadow-host').shadowRoot;
+    var shFa = sr.getElementById('sh-fa');
+    var shEn = sr.getElementById('sh-en');
+    results['shadow-fa'] = { pass: getComputedStyle(shFa).direction === 'rtl' && shFa.getAttribute('data-rtl-smart') === 'rtl', got: { dir: getComputedStyle(shFa).direction, marker: shFa.getAttribute('data-rtl-smart') } };
+    results['shadow-en'] = { pass: getComputedStyle(shEn).direction === 'ltr' && !shEn.getAttribute('data-rtl-smart'), got: { dir: getComputedStyle(shEn).direction, marker: shEn.getAttribute('data-rtl-smart') } };
+
+    // hidden element
+    var hf = document.getElementById('hidden-fa');
+    results['hidden-fa'] = { pass: hf.getAttribute('data-rtl-smart') === 'rtl' && hf.getAttribute('dir') === 'rtl', got: { dirAttr: hf.getAttribute('dir'), marker: hf.getAttribute('data-rtl-smart') } };
+
+    // dynamic insertion + text replacement
+    var dyn = document.createElement('p');
+    dyn.id = 'dyn';
+    dyn.textContent = 'متن فارسی داینامیک';
+    document.getElementById('dyn-anchor').after(dyn);
+    await new Promise(function (r) { setTimeout(r, 30); });
+    var d1 = { dir: getComputedStyle(dyn).direction, marker: dyn.getAttribute('data-rtl-smart') };
+    dyn.textContent = 'This text became English now.';
+    await new Promise(function (r) { setTimeout(r, 30); });
+    var d2 = { dir: getComputedStyle(dyn).direction, marker: dyn.getAttribute('data-rtl-smart'), dirAttr: dyn.getAttribute('dir') };
+    dyn.textContent = 'دوباره فارسی شد';
+    await new Promise(function (r) { setTimeout(r, 30); });
+    var d3 = { dir: getComputedStyle(dyn).direction, marker: dyn.getAttribute('data-rtl-smart') };
+    results['dyn'] = {
+      pass: d1.dir === 'rtl' && d1.marker === 'rtl' && d2.dir === 'ltr' && (d2.marker === 'ltr' || d2.marker === null) && d3.dir === 'rtl' && d3.marker === 'rtl',
+      got: { fa: d1, en: d2, fa2: d3 }
+    };
+
+    // input typing simulation
+    var in1 = document.getElementById('in1');
+    in1.value = 'Hello English value';
+    in1.dispatchEvent(new Event('input', { bubbles: true }));
+    var i1 = { dir: getComputedStyle(in1).direction, marker: in1.getAttribute('data-rtl-smart') };
+    in1.value = 'سلام دوباره';
+    in1.dispatchEvent(new Event('input', { bubbles: true }));
+    var i2 = { dir: getComputedStyle(in1).direction, marker: in1.getAttribute('data-rtl-smart') };
+    var in2 = document.getElementById('in2');
+    in2.value = 'فارسی شد';
+    in2.dispatchEvent(new Event('input', { bubbles: true }));
+    var i3 = { dir: getComputedStyle(in2).direction, marker: in2.getAttribute('data-rtl-smart') };
+    results['input-typing'] = {
+      pass: i1.dir === 'ltr' && i1.marker === 'ltr' && i2.dir === 'rtl' && i2.marker === 'rtl' && i3.dir === 'rtl' && i3.marker === 'rtl',
+      got: { in1en: i1, in1fa: i2, in2fa: i3 }
+    };
+
+    // contenteditable switching
+    var ce = document.getElementById('ce');
+    ce.textContent = 'Hello editable world';
+    await new Promise(function (r) { setTimeout(r, 30); });
+    var c1 = { dir: getComputedStyle(ce).direction, marker: ce.getAttribute('data-rtl-smart') };
+    ce.textContent = 'فارسی شد دوباره';
+    await new Promise(function (r) { setTimeout(r, 30); });
+    var c2 = { dir: getComputedStyle(ce).direction, marker: ce.getAttribute('data-rtl-smart') };
+    results['ce-switch'] = {
+      pass: c1.dir === 'ltr' && c2.dir === 'rtl' && c2.marker === 'rtl',
+      got: { en: c1, fa: c2 }
+    };
+
+    // analyzer unit checks
+    var A = window.__RTL_SMART_ENGINE__.analyze;
+    var unit = {
+      '': null, '12345 !!!': null, 'سلام': 'rtl', 'Hello world': 'ltr',
+      'ChatGPT چیست؟': 'rtl', 'I traveled to تهران last year and it was great.': 'ltr',
+      'تهران is nice': 'rtl', 'Hello world سلام': 'ltr', 'سلام Hello world': 'rtl',
+      'OpenAI GPT-4 توضیح بده': 'rtl'
+    };
+    var unitFails = [];
+    for (var s in unit) {
+      var got = A(s).dir;
+      if (got !== unit[s]) unitFails.push(JSON.stringify(s) + ': got ' + got + ' want ' + unit[s]);
+    }
+    results['analyze-units'] = { pass: unitFails.length === 0, fails: unitFails };
+
+    // summary
+    var total = 0, failed = 0;
+    for (var r in results) { total++; if (!results[r].pass) failed++; }
+    return { engine: !!window.__RTL_SMART_ENGINE__, version: window.__RTL_SMART_ENGINE__ && window.__RTL_SMART_ENGINE__.version, total: total, failed: failed, results: results };
+  };
+</script>
+</body>
+</html>

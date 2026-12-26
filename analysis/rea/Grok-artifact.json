@@ -1,0 +1,225 @@
+{
+  "evidence_id": "ev_27da5e1a7649eeab227f02a2736e2525170a2907eaf5bf0e4c9ac1a511135897",
+  "subject": {
+    "name": "pake-grok.exe",
+    "digest": {
+      "sha256": "d56fa63a7db8dfee39c995fdc5f749c69d73b44644f851187b14c53df49bf2db"
+    },
+    "local_path": "C:\\Users\\<user>\\AppData\\Local\\Temp\\opencode\\msi-admin\\Grok_x64\\PFiles\\Grok\\pake-grok.exe",
+    "format": "pe",
+    "architecture": null
+  },
+  "provider": {
+    "id": "rea-artifact-graph",
+    "name": "REA safe artifact graph provider",
+    "version": "1"
+  },
+  "analysis_profile": null,
+  "predicate_type": "rea.analysis",
+  "operation": "inspect_artifact",
+  "parameters": {
+    "integrity_policy": "fail",
+    "input_path": "C:\\Users\\<user>\\AppData\\Local\\Temp\\opencode\\msi-admin\\Grok_x64\\PFiles\\Grok\\pake-grok.exe"
+  },
+  "raw_result": null,
+  "normalized_result": {
+    "inspection_id": "ai_5432bc34529e2ae6400584f6c91b7843c6f79a34a718278d16722facdb790641",
+    "subject": {
+      "manifest_id": "agm_8afe531a06ae43a817cca1b03764d3f2af673b4f02c45963e3ec137c4514f5f5",
+      "root_artifact_id": "art_b2878a04893a0b08303af5577cd1af3df14177310c67ff8f03faf60c447e390a",
+      "root_sha256": "d56fa63a7db8dfee39c995fdc5f749c69d73b44644f851187b14c53df49bf2db",
+      "root_format": "pe"
+    },
+    "substeps": [
+      {
+        "substep_id": "ais_a6373bbf842cc1a02781646813fb14e210cff01bb76350db0af0036467ba8dcc",
+        "operation": "inventory_artifact",
+        "status": "completed",
+        "evidence_id": "ev_223b58cdc7b1b48f1bb9f050eca959471680381466a5bbdd014ad74c241626c0",
+        "evidence": {
+          "evidence_id": "ev_223b58cdc7b1b48f1bb9f050eca959471680381466a5bbdd014ad74c241626c0",
+          "subject": {
+            "name": "pake-grok.exe",
+            "digest": {
+              "sha256": "d56fa63a7db8dfee39c995fdc5f749c69d73b44644f851187b14c53df49bf2db"
+            },
+            "local_path": "C:\\Users\\<user>\\AppData\\Local\\Temp\\opencode\\msi-admin\\Grok_x64\\PFiles\\Grok\\pake-grok.exe",
+            "format": "pe",
+            "architecture": null
+          },
+          "provider": {
+            "id": "rea-artifact-graph",
+            "name": "REA safe artifact graph provider",
+            "version": "1"
+          },
+          "analysis_profile": null,
+          "predicate_type": "rea.analysis",
+          "operation": "inventory_artifact",
+          "parameters": {
+            "integrity_policy": "fail"
+          },
+          "raw_result": null,
+          "normalized_result": {
+            "manifest": {
+              "manifest_id": "agm_8afe531a06ae43a817cca1b03764d3f2af673b4f02c45963e3ec137c4514f5f5",
+              "root_artifact_id": "art_b2878a04893a0b08303af5577cd1af3df14177310c67ff8f03faf60c447e390a",
+              "root_sha256": "d56fa63a7db8dfee39c995fdc5f749c69d73b44644f851187b14c53df49bf2db",
+              "root_format": "pe",
+              "graph_sha256": "2bbdf9426b1beb5f23e01f3897423769030813ab5bd01cc574d811b18a24e90a",
+              "node_count": 1,
+              "occurrence_count": 1,
+              "edge_count": 0
+            },
+            "nodes": [
+              {
+                "artifact_id": "art_b2878a04893a0b08303af5577cd1af3df14177310c67ff8f03faf60c447e390a",
+                "format": "pe",
+                "sha256": "d56fa63a7db8dfee39c995fdc5f749c69d73b44644f851187b14c53df49bf2db",
+                "size": 8613376,
+                "media_type": null,
+                "architecture": null,
+                "content_state": "materialized",
+                "limitations": []
+              }
+            ],
+            "occurrences": [
+              {
+                "occurrence_id": "occ_6acfaafda8bc80994731cf100645fed9f2e57bd1a26d6e0559157f1413b14ded",
+                "artifact_id": "art_b2878a04893a0b08303af5577cd1af3df14177310c67ff8f03faf60c447e390a",
+                "parent_occurrence_id": null,
+                "logical_path": ".",
+                "entry_kind": "file",
+                "artifact_kind": "executable",
+                "artifact_format": "pe",
+                "declared_size": 8613376,
+                "compressed_size": null,
+                "executable": true,
+                "encrypted": false,
+                "hash_status": "verified",
+                "source_location": null,
+                "limitations": []
+              }
+            ],
+            "edges": [],
+            "provenance": [],
+            "integrity_contradictions": [],
+            "coverage": {
+              "scope": "root",
+              "status": "complete"
+            },
+            "limitations": [
+              "Inventory covers root bytes only; child container entries were not examined."
+            ]
+          },
+          "confidence": "observed",
+          "authority": "shipped-artifact",
+          "environment": null,
+          "limitations": [
+            "Inventory covers root bytes only; child container entries were not examined."
+          ],
+          "relationship_coverage": null,
+          "locations": [],
+          "evidence_links": []
+        }
+      }
+    ],
+    "observations": [
+      {
+        "observation_id": "aio_40ee3452fd5d607a3770a1432b62ec5d2b6bdda2fb3768cdc5fc6fb4e0dc4768",
+        "kind": "root-manifest",
+        "subject": "art_b2878a04893a0b08303af5577cd1af3df14177310c67ff8f03faf60c447e390a",
+        "value": {
+          "manifest_id": "agm_8afe531a06ae43a817cca1b03764d3f2af673b4f02c45963e3ec137c4514f5f5",
+          "root_artifact_id": "art_b2878a04893a0b08303af5577cd1af3df14177310c67ff8f03faf60c447e390a",
+          "root_sha256": "d56fa63a7db8dfee39c995fdc5f749c69d73b44644f851187b14c53df49bf2db",
+          "root_format": "pe",
+          "graph_sha256": "2bbdf9426b1beb5f23e01f3897423769030813ab5bd01cc574d811b18a24e90a",
+          "node_count": 1,
+          "occurrence_count": 1,
+          "edge_count": 0
+        },
+        "evidence_id": "ev_223b58cdc7b1b48f1bb9f050eca959471680381466a5bbdd014ad74c241626c0"
+      }
+    ],
+    "hypotheses": [
+      {
+        "hypothesis_id": "aih_24d1fe81919210affca7201b2143778b3671aeadd12db9c97777f66941a2d569",
+        "statement": "The PE artifact may contain managed CLI metadata or native code; inventory bytes alone do not distinguish them.",
+        "confidence": "low",
+        "basis_evidence_ids": [
+          "ev_223b58cdc7b1b48f1bb9f050eca959471680381466a5bbdd014ad74c241626c0"
+        ],
+        "limitation": "Format classification proposes a bounded follow-up; it is not semantic proof."
+      }
+    ],
+    "contradictions": [],
+    "unexplored_branches": [
+      {
+        "branch_id": "aib_452159b04f5609dfde94a107d4fce49655545fc11a750fa246ec23e355b6848e",
+        "reason": "format-specific-analysis-required",
+        "detail": "inspect_managed_artifact was not run by provider-neutral artifact inspection.",
+        "next_probe": {
+          "operation": "inspect_managed_artifact",
+          "rationale": "Check execution-free CLI metadata before choosing a deep native provider.",
+          "authority": "managed-static-analysis"
+        },
+        "evidence_id": "ev_223b58cdc7b1b48f1bb9f050eca959471680381466a5bbdd014ad74c241626c0"
+      },
+      {
+        "branch_id": "aib_af72db7acfca5a1b6903c270beabe047d1bbb83cd591a282d00ebd2a6d4ebb16",
+        "reason": "format-specific-analysis-required",
+        "detail": "open_binary was not run by provider-neutral artifact inspection.",
+        "next_probe": {
+          "operation": "open_binary",
+          "rationale": "Open as native code only when managed inspection reports a native or mixed boundary.",
+          "authority": "native-analysis-provider"
+        },
+        "evidence_id": "ev_223b58cdc7b1b48f1bb9f050eca959471680381466a5bbdd014ad74c241626c0"
+      }
+    ],
+    "next_probes": [
+      {
+        "operation": "inspect_managed_artifact",
+        "rationale": "Check execution-free CLI metadata before choosing a deep native provider.",
+        "authority": "managed-static-analysis"
+      },
+      {
+        "operation": "open_binary",
+        "rationale": "Open as native code only when managed inspection reports a native or mixed boundary.",
+        "authority": "native-analysis-provider"
+      }
+    ],
+    "coverage": {
+      "status": "complete-within-substeps",
+      "substeps_completed": 1,
+      "observations_retained": 1,
+      "observations_omitted": 0,
+      "hypotheses_retained": 1,
+      "hypotheses_omitted": 0,
+      "unexplored_branches_retained": 2,
+      "unexplored_branches_omitted": 0,
+      "next_probes_retained": 2,
+      "next_probes_omitted": 0
+    },
+    "evidence_links": [
+      "ev_223b58cdc7b1b48f1bb9f050eca959471680381466a5bbdd014ad74c241626c0"
+    ],
+    "limitations": [
+      "Inspection derives bounded static hypotheses and next probes; it does not execute the artifact or claim format-specific semantics.",
+      "Inventory covers root bytes only; child container entries were not examined."
+    ]
+  },
+  "confidence": "observed",
+  "authority": "shipped-artifact",
+  "environment": null,
+  "limitations": [
+    "Inspection derives bounded static hypotheses and next probes; it does not execute the artifact or claim format-specific semantics.",
+    "Inventory covers root bytes only; child container entries were not examined."
+  ],
+  "relationship_coverage": null,
+  "locations": [],
+  "evidence_links": [
+    "ev_223b58cdc7b1b48f1bb9f050eca959471680381466a5bbdd014ad74c241626c0"
+  ],
+  "caller_input_path": "C:\\Users\\<user>\\AppData\\Local\\Temp\\opencode\\msi-admin\\Grok_x64\\PFiles\\Grok\\pake-grok.exe"
+}

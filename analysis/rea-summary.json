@@ -1,0 +1,982 @@
+[
+  {
+    "app": "ChatGPT",
+    "exe": "pake-chatgpt.exe",
+    "url": "https://chatgpt.com/",
+    "sha256": "13477bf768ef5e1c8ab22317befdab6e3c71e35703289f801e261374760e09a7",
+    "bytes": 8595456,
+    "format": "pe32-plus",
+    "architecture": "amd64",
+    "imphash": {
+      "algorithm": "pefile",
+      "md5": "fc4f8050a55dd6d677f993dd15179525",
+      "reason": null
+    },
+    "evidence_id_inspect_artifact": "ev_64a30900f38191d607b17fae5854042c4d7ae314a7b075d71f50408dad1f5d81",
+    "evidence_id_imports": "ev_c76a7f8a5f92c167fa6f6acda55d3da54a9ece5e9c4285f58bdac62558eb2399",
+    "evidence_id_resources": "ev_a88ce4eb4973446a8646ccfc53743e4ebfc8b516141c246b7b4978f40e39b09f",
+    "imports": [
+      {
+        "dll": "bcryptprimitives.dll",
+        "fns": 1
+      },
+      {
+        "dll": "kernel32.dll",
+        "fns": 112
+      },
+      {
+        "dll": "advapi32.dll",
+        "fns": 9
+      },
+      {
+        "dll": "ntdll.dll",
+        "fns": 9
+      },
+      {
+        "dll": "api-ms-win-core-synch-l1-2-0.dll",
+        "fns": 3
+      },
+      {
+        "dll": "user32.dll",
+        "fns": 136
+      },
+      {
+        "dll": "shell32.dll",
+        "fns": 15
+      },
+      {
+        "dll": "ole32.dll",
+        "fns": 7
+      },
+      {
+        "dll": "comctl32.dll",
+        "fns": 4
+      },
+      {
+        "dll": "shlwapi.dll",
+        "fns": 1
+      },
+      {
+        "dll": "gdi32.dll",
+        "fns": 14
+      },
+      {
+        "dll": "combase.dll",
+        "fns": 4
+      },
+      {
+        "dll": "imm32.dll",
+        "fns": 3
+      },
+      {
+        "dll": "dwmapi.dll",
+        "fns": 3
+      },
+      {
+        "dll": "api-ms-win-core-winrt-l1-1-0.dll",
+        "fns": 1
+      },
+      {
+        "dll": "oleaut32.dll",
+        "fns": 4
+      },
+      {
+        "dll": "api-ms-win-core-winrt-error-l1-1-0.dll",
+        "fns": 1
+      },
+      {
+        "dll": "ws2_32.dll",
+        "fns": 19
+      },
+      {
+        "dll": "ADVAPI32.dll",
+        "fns": 5
+      },
+      {
+        "dll": "bcrypt.dll",
+        "fns": 1
+      },
+      {
+        "dll": "api-ms-win-crt-math-l1-1-0.dll",
+        "fns": 9
+      },
+      {
+        "dll": "api-ms-win-crt-string-l1-1-0.dll",
+        "fns": 4
+      },
+      {
+        "dll": "api-ms-win-crt-convert-l1-1-0.dll",
+        "fns": 3
+      },
+      {
+        "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+        "fns": 19
+      },
+      {
+        "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+        "fns": 2
+      },
+      {
+        "dll": "api-ms-win-crt-locale-l1-1-0.dll",
+        "fns": 1
+      },
+      {
+        "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+        "fns": 5
+      }
+    ],
+    "webview_related_imports": [],
+    "resource_count": 10,
+    "icon_groups": 1,
+    "icon_sizes": [
+      "0x0",
+      "128x128",
+      "64x64",
+      "48x48",
+      "32x32",
+      "24x24",
+      "16x16"
+    ],
+    "import_function_total": 395
+  },
+  {
+    "app": "DeepSeek",
+    "exe": "pake-deepseek.exe",
+    "url": "https://chat.deepseek.com/",
+    "sha256": "3e4481083a8996ae5369bc58d197a8f892f5cb8fd76186179e9d11509c7d5bde",
+    "bytes": 8570880,
+    "format": "pe32-plus",
+    "architecture": "amd64",
+    "imphash": {
+      "algorithm": "pefile",
+      "md5": "fc4f8050a55dd6d677f993dd15179525",
+      "reason": null
+    },
+    "evidence_id_inspect_artifact": "ev_25d9290cb2cfce0632b0dca576b2c65bdc47e44e56e1e240effeba3df0159f7e",
+    "evidence_id_imports": "ev_1503c02632c0cd618670c16b2fc5a38920377c51acf83585b38a3b81487a8e0e",
+    "evidence_id_resources": "ev_54cc5bfbf7e4e8ac6a4a07a0775ac8b874d9fcfa8bc3d1404d0286486f40d4ed",
+    "imports": [
+      {
+        "dll": "bcryptprimitives.dll",
+        "fns": 1
+      },
+      {
+        "dll": "kernel32.dll",
+        "fns": 112
+      },
+      {
+        "dll": "advapi32.dll",
+        "fns": 9
+      },
+      {
+        "dll": "ntdll.dll",
+        "fns": 9
+      },
+      {
+        "dll": "api-ms-win-core-synch-l1-2-0.dll",
+        "fns": 3
+      },
+      {
+        "dll": "user32.dll",
+        "fns": 136
+      },
+      {
+        "dll": "shell32.dll",
+        "fns": 15
+      },
+      {
+        "dll": "ole32.dll",
+        "fns": 7
+      },
+      {
+        "dll": "comctl32.dll",
+        "fns": 4
+      },
+      {
+        "dll": "shlwapi.dll",
+        "fns": 1
+      },
+      {
+        "dll": "gdi32.dll",
+        "fns": 14
+      },
+      {
+        "dll": "combase.dll",
+        "fns": 4
+      },
+      {
+        "dll": "imm32.dll",
+        "fns": 3
+      },
+      {
+        "dll": "dwmapi.dll",
+        "fns": 3
+      },
+      {
+        "dll": "api-ms-win-core-winrt-l1-1-0.dll",
+        "fns": 1
+      },
+      {
+        "dll": "oleaut32.dll",
+        "fns": 4
+      },
+      {
+        "dll": "api-ms-win-core-winrt-error-l1-1-0.dll",
+        "fns": 1
+      },
+      {
+        "dll": "ws2_32.dll",
+        "fns": 19
+      },
+      {
+        "dll": "ADVAPI32.dll",
+        "fns": 5
+      },
+      {
+        "dll": "bcrypt.dll",
+        "fns": 1
+      },
+      {
+        "dll": "api-ms-win-crt-math-l1-1-0.dll",
+        "fns": 9
+      },
+      {
+        "dll": "api-ms-win-crt-string-l1-1-0.dll",
+        "fns": 4
+      },
+      {
+        "dll": "api-ms-win-crt-convert-l1-1-0.dll",
+        "fns": 3
+      },
+      {
+        "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+        "fns": 19
+      },
+      {
+        "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+        "fns": 2
+      },
+      {
+        "dll": "api-ms-win-crt-locale-l1-1-0.dll",
+        "fns": 1
+      },
+      {
+        "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+        "fns": 5
+      }
+    ],
+    "webview_related_imports": [],
+    "resource_count": 10,
+    "icon_groups": 1,
+    "icon_sizes": [
+      "0x0",
+      "128x128",
+      "64x64",
+      "48x48",
+      "32x32",
+      "24x24",
+      "16x16"
+    ],
+    "import_function_total": 395
+  },
+  {
+    "app": "Excalidraw",
+    "exe": "pake-excalidraw.exe",
+    "url": "https://excalidraw.com/",
+    "sha256": "e296df48e500cd45737c7516f18b3a16517764db426c472c28a9f61cedecd0c8",
+    "bytes": 8559616,
+    "format": "pe32-plus",
+    "architecture": "amd64",
+    "imphash": {
+      "algorithm": "pefile",
+      "md5": "fc4f8050a55dd6d677f993dd15179525",
+      "reason": null
+    },
+    "evidence_id_inspect_artifact": "ev_53b9e427aedd2b6d42e91ce40575250e6a17cb98af08765a2ea81756dfe9e379",
+    "evidence_id_imports": "ev_fd4f8bcabed86192171b90a0a29b7a2ee99a3573d0b7aed80ca2a69bf6376daa",
+    "evidence_id_resources": "ev_fd8ee71abbafc60f4cbe1b502a9494895c0a6e76272dbfa6698dfac2ae640e91",
+    "imports": [
+      {
+        "dll": "bcryptprimitives.dll",
+        "fns": 1
+      },
+      {
+        "dll": "kernel32.dll",
+        "fns": 112
+      },
+      {
+        "dll": "advapi32.dll",
+        "fns": 9
+      },
+      {
+        "dll": "ntdll.dll",
+        "fns": 9
+      },
+      {
+        "dll": "api-ms-win-core-synch-l1-2-0.dll",
+        "fns": 3
+      },
+      {
+        "dll": "user32.dll",
+        "fns": 136
+      },
+      {
+        "dll": "shell32.dll",
+        "fns": 15
+      },
+      {
+        "dll": "ole32.dll",
+        "fns": 7
+      },
+      {
+        "dll": "comctl32.dll",
+        "fns": 4
+      },
+      {
+        "dll": "shlwapi.dll",
+        "fns": 1
+      },
+      {
+        "dll": "gdi32.dll",
+        "fns": 14
+      },
+      {
+        "dll": "combase.dll",
+        "fns": 4
+      },
+      {
+        "dll": "imm32.dll",
+        "fns": 3
+      },
+      {
+        "dll": "dwmapi.dll",
+        "fns": 3
+      },
+      {
+        "dll": "api-ms-win-core-winrt-l1-1-0.dll",
+        "fns": 1
+      },
+      {
+        "dll": "oleaut32.dll",
+        "fns": 4
+      },
+      {
+        "dll": "api-ms-win-core-winrt-error-l1-1-0.dll",
+        "fns": 1
+      },
+      {
+        "dll": "ws2_32.dll",
+        "fns": 19
+      },
+      {
+        "dll": "ADVAPI32.dll",
+        "fns": 5
+      },
+      {
+        "dll": "bcrypt.dll",
+        "fns": 1
+      },
+      {
+        "dll": "api-ms-win-crt-math-l1-1-0.dll",
+        "fns": 9
+      },
+      {
+        "dll": "api-ms-win-crt-string-l1-1-0.dll",
+        "fns": 4
+      },
+      {
+        "dll": "api-ms-win-crt-convert-l1-1-0.dll",
+        "fns": 3
+      },
+      {
+        "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+        "fns": 19
+      },
+      {
+        "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+        "fns": 2
+      },
+      {
+        "dll": "api-ms-win-crt-locale-l1-1-0.dll",
+        "fns": 1
+      },
+      {
+        "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+        "fns": 5
+      }
+    ],
+    "webview_related_imports": [],
+    "resource_count": 10,
+    "icon_groups": 1,
+    "icon_sizes": [
+      "0x0",
+      "128x128",
+      "64x64",
+      "48x48",
+      "32x32",
+      "24x24",
+      "16x16"
+    ],
+    "import_function_total": 395
+  },
+  {
+    "app": "Gemini",
+    "exe": "pake-gemini.exe",
+    "url": "https://gemini.google.com/",
+    "sha256": "aa13e5be1bc9a6ccad995dc0c066615afd0ac45d23829356296b643320b971d4",
+    "bytes": 8563200,
+    "format": "pe32-plus",
+    "architecture": "amd64",
+    "imphash": {
+      "algorithm": "pefile",
+      "md5": "fc4f8050a55dd6d677f993dd15179525",
+      "reason": null
+    },
+    "evidence_id_inspect_artifact": "ev_a5f51360cfa113f9ed4929aece50a8380b910dcee64eba64b37aa5e02774d8c3",
+    "evidence_id_imports": "ev_642e07c6a57854dae8c911e5cb4201d46aef72b52972aee1358f3bdeaa4e626f",
+    "evidence_id_resources": "ev_16f44f2ddecc5aa46db7b5ae2d9254bb2892b7b27c9b082615fe241c9be1b5ac",
+    "imports": [
+      {
+        "dll": "bcryptprimitives.dll",
+        "fns": 1
+      },
+      {
+        "dll": "kernel32.dll",
+        "fns": 112
+      },
+      {
+        "dll": "advapi32.dll",
+        "fns": 9
+      },
+      {
+        "dll": "ntdll.dll",
+        "fns": 9
+      },
+      {
+        "dll": "api-ms-win-core-synch-l1-2-0.dll",
+        "fns": 3
+      },
+      {
+        "dll": "user32.dll",
+        "fns": 136
+      },
+      {
+        "dll": "shell32.dll",
+        "fns": 15
+      },
+      {
+        "dll": "ole32.dll",
+        "fns": 7
+      },
+      {
+        "dll": "comctl32.dll",
+        "fns": 4
+      },
+      {
+        "dll": "shlwapi.dll",
+        "fns": 1
+      },
+      {
+        "dll": "gdi32.dll",
+        "fns": 14
+      },
+      {
+        "dll": "combase.dll",
+        "fns": 4
+      },
+      {
+        "dll": "imm32.dll",
+        "fns": 3
+      },
+      {
+        "dll": "dwmapi.dll",
+        "fns": 3
+      },
+      {
+        "dll": "api-ms-win-core-winrt-l1-1-0.dll",
+        "fns": 1
+      },
+      {
+        "dll": "oleaut32.dll",
+        "fns": 4
+      },
+      {
+        "dll": "api-ms-win-core-winrt-error-l1-1-0.dll",
+        "fns": 1
+      },
+      {
+        "dll": "ws2_32.dll",
+        "fns": 19
+      },
+      {
+        "dll": "ADVAPI32.dll",
+        "fns": 5
+      },
+      {
+        "dll": "bcrypt.dll",
+        "fns": 1
+      },
+      {
+        "dll": "api-ms-win-crt-math-l1-1-0.dll",
+        "fns": 9
+      },
+      {
+        "dll": "api-ms-win-crt-string-l1-1-0.dll",
+        "fns": 4
+      },
+      {
+        "dll": "api-ms-win-crt-convert-l1-1-0.dll",
+        "fns": 3
+      },
+      {
+        "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+        "fns": 19
+      },
+      {
+        "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+        "fns": 2
+      },
+      {
+        "dll": "api-ms-win-crt-locale-l1-1-0.dll",
+        "fns": 1
+      },
+      {
+        "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+        "fns": 5
+      }
+    ],
+    "webview_related_imports": [],
+    "resource_count": 10,
+    "icon_groups": 1,
+    "icon_sizes": [
+      "0x0",
+      "128x128",
+      "64x64",
+      "48x48",
+      "32x32",
+      "24x24",
+      "16x16"
+    ],
+    "import_function_total": 395
+  },
+  {
+    "app": "Grok",
+    "exe": "pake-grok.exe",
+    "url": "https://grok.com/",
+    "sha256": "d56fa63a7db8dfee39c995fdc5f749c69d73b44644f851187b14c53df49bf2db",
+    "bytes": 8613376,
+    "format": "pe32-plus",
+    "architecture": "amd64",
+    "imphash": {
+      "algorithm": "pefile",
+      "md5": "fc4f8050a55dd6d677f993dd15179525",
+      "reason": null
+    },
+    "evidence_id_inspect_artifact": "ev_27da5e1a7649eeab227f02a2736e2525170a2907eaf5bf0e4c9ac1a511135897",
+    "evidence_id_imports": "ev_bc2d5469771fe78a2d152b84cfd98a0f2f24d4ba28efb1236a17d5346155e86a",
+    "evidence_id_resources": "ev_cdb785cd734ee96df50b125071c2528c7ca96f573cdfb627008be693c1aad116",
+    "imports": [
+      {
+        "dll": "bcryptprimitives.dll",
+        "fns": 1
+      },
+      {
+        "dll": "kernel32.dll",
+        "fns": 112
+      },
+      {
+        "dll": "advapi32.dll",
+        "fns": 9
+      },
+      {
+        "dll": "ntdll.dll",
+        "fns": 9
+      },
+      {
+        "dll": "api-ms-win-core-synch-l1-2-0.dll",
+        "fns": 3
+      },
+      {
+        "dll": "user32.dll",
+        "fns": 136
+      },
+      {
+        "dll": "shell32.dll",
+        "fns": 15
+      },
+      {
+        "dll": "ole32.dll",
+        "fns": 7
+      },
+      {
+        "dll": "comctl32.dll",
+        "fns": 4
+      },
+      {
+        "dll": "shlwapi.dll",
+        "fns": 1
+      },
+      {
+        "dll": "gdi32.dll",
+        "fns": 14
+      },
+      {
+        "dll": "combase.dll",
+        "fns": 4
+      },
+      {
+        "dll": "imm32.dll",
+        "fns": 3
+      },
+      {
+        "dll": "dwmapi.dll",
+        "fns": 3
+      },
+      {
+        "dll": "api-ms-win-core-winrt-l1-1-0.dll",
+        "fns": 1
+      },
+      {
+        "dll": "oleaut32.dll",
+        "fns": 4
+      },
+      {
+        "dll": "api-ms-win-core-winrt-error-l1-1-0.dll",
+        "fns": 1
+      },
+      {
+        "dll": "ws2_32.dll",
+        "fns": 19
+      },
+      {
+        "dll": "ADVAPI32.dll",
+        "fns": 5
+      },
+      {
+        "dll": "bcrypt.dll",
+        "fns": 1
+      },
+      {
+        "dll": "api-ms-win-crt-math-l1-1-0.dll",
+        "fns": 9
+      },
+      {
+        "dll": "api-ms-win-crt-string-l1-1-0.dll",
+        "fns": 4
+      },
+      {
+        "dll": "api-ms-win-crt-convert-l1-1-0.dll",
+        "fns": 3
+      },
+      {
+        "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+        "fns": 19
+      },
+      {
+        "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+        "fns": 2
+      },
+      {
+        "dll": "api-ms-win-crt-locale-l1-1-0.dll",
+        "fns": 1
+      },
+      {
+        "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+        "fns": 5
+      }
+    ],
+    "webview_related_imports": [],
+    "resource_count": 10,
+    "icon_groups": 1,
+    "icon_sizes": [
+      "0x0",
+      "128x128",
+      "64x64",
+      "48x48",
+      "32x32",
+      "24x24",
+      "16x16"
+    ],
+    "import_function_total": 395
+  },
+  {
+    "app": "Qwerty",
+    "exe": "pake-qwerty.exe",
+    "url": "https://qwerty.kaiyi.cool/",
+    "sha256": "4a3c023e5fef51d130d325cf262e9bf20c03c3e542811520e1d04d574bb3d939",
+    "bytes": 8598016,
+    "format": "pe32-plus",
+    "architecture": "amd64",
+    "imphash": {
+      "algorithm": "pefile",
+      "md5": "fc4f8050a55dd6d677f993dd15179525",
+      "reason": null
+    },
+    "evidence_id_inspect_artifact": "ev_941f48d3c76b79e61d8f5778dec77eecb084ebe2dee1c2843f317473d29009df",
+    "evidence_id_imports": "ev_3af04faadf690c778a9eef93352de90ab9d9df5ab499c5f16cd02ec8416cb89b",
+    "evidence_id_resources": "ev_bb44b044a6fbfa159808910fa23a525a94783c28f6c6dec533184fd354efd458",
+    "imports": [
+      {
+        "dll": "bcryptprimitives.dll",
+        "fns": 1
+      },
+      {
+        "dll": "kernel32.dll",
+        "fns": 112
+      },
+      {
+        "dll": "advapi32.dll",
+        "fns": 9
+      },
+      {
+        "dll": "ntdll.dll",
+        "fns": 9
+      },
+      {
+        "dll": "api-ms-win-core-synch-l1-2-0.dll",
+        "fns": 3
+      },
+      {
+        "dll": "user32.dll",
+        "fns": 136
+      },
+      {
+        "dll": "shell32.dll",
+        "fns": 15
+      },
+      {
+        "dll": "ole32.dll",
+        "fns": 7
+      },
+      {
+        "dll": "comctl32.dll",
+        "fns": 4
+      },
+      {
+        "dll": "shlwapi.dll",
+        "fns": 1
+      },
+      {
+        "dll": "gdi32.dll",
+        "fns": 14
+      },
+      {
+        "dll": "combase.dll",
+        "fns": 4
+      },
+      {
+        "dll": "imm32.dll",
+        "fns": 3
+      },
+      {
+        "dll": "dwmapi.dll",
+        "fns": 3
+      },
+      {
+        "dll": "api-ms-win-core-winrt-l1-1-0.dll",
+        "fns": 1
+      },
+      {
+        "dll": "oleaut32.dll",
+        "fns": 4
+      },
+      {
+        "dll": "api-ms-win-core-winrt-error-l1-1-0.dll",
+        "fns": 1
+      },
+      {
+        "dll": "ws2_32.dll",
+        "fns": 19
+      },
+      {
+        "dll": "ADVAPI32.dll",
+        "fns": 5
+      },
+      {
+        "dll": "bcrypt.dll",
+        "fns": 1
+      },
+      {
+        "dll": "api-ms-win-crt-math-l1-1-0.dll",
+        "fns": 9
+      },
+      {
+        "dll": "api-ms-win-crt-string-l1-1-0.dll",
+        "fns": 4
+      },
+      {
+        "dll": "api-ms-win-crt-convert-l1-1-0.dll",
+        "fns": 3
+      },
+      {
+        "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+        "fns": 19
+      },
+      {
+        "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+        "fns": 2
+      },
+      {
+        "dll": "api-ms-win-crt-locale-l1-1-0.dll",
+        "fns": 1
+      },
+      {
+        "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+        "fns": 5
+      }
+    ],
+    "webview_related_imports": [],
+    "resource_count": 10,
+    "icon_groups": 1,
+    "icon_sizes": [
+      "0x0",
+      "128x128",
+      "64x64",
+      "48x48",
+      "32x32",
+      "24x24",
+      "16x16"
+    ],
+    "import_function_total": 395
+  },
+  {
+    "app": "Twitter",
+    "exe": "pake-twitter.exe",
+    "url": "https://x.com/",
+    "sha256": "278328a74e8fe960fd7ffeb785addf206eb389cef1c951bbd82c56392ef571a2",
+    "bytes": 8564224,
+    "format": "pe32-plus",
+    "architecture": "amd64",
+    "imphash": {
+      "algorithm": "pefile",
+      "md5": "fc4f8050a55dd6d677f993dd15179525",
+      "reason": null
+    },
+    "evidence_id_inspect_artifact": "ev_2894a796cdf40e3c6db8214076e194efd9f3b80d1509848f0f62ce2962366d75",
+    "evidence_id_imports": "ev_ee674779a4af8364b754c5ace65c62cb5171c22552039b9409370e0b48304ef8",
+    "evidence_id_resources": "ev_e62591f8e6e65316b5fcd8393bc177a07003cfd79b2d833217492a3f8bc03940",
+    "imports": [
+      {
+        "dll": "bcryptprimitives.dll",
+        "fns": 1
+      },
+      {
+        "dll": "kernel32.dll",
+        "fns": 112
+      },
+      {
+        "dll": "advapi32.dll",
+        "fns": 9
+      },
+      {
+        "dll": "ntdll.dll",
+        "fns": 9
+      },
+      {
+        "dll": "api-ms-win-core-synch-l1-2-0.dll",
+        "fns": 3
+      },
+      {
+        "dll": "user32.dll",
+        "fns": 136
+      },
+      {
+        "dll": "shell32.dll",
+        "fns": 15
+      },
+      {
+        "dll": "ole32.dll",
+        "fns": 7
+      },
+      {
+        "dll": "comctl32.dll",
+        "fns": 4
+      },
+      {
+        "dll": "shlwapi.dll",
+        "fns": 1
+      },
+      {
+        "dll": "gdi32.dll",
+        "fns": 14
+      },
+      {
+        "dll": "combase.dll",
+        "fns": 4
+      },
+      {
+        "dll": "imm32.dll",
+        "fns": 3
+      },
+      {
+        "dll": "dwmapi.dll",
+        "fns": 3
+      },
+      {
+        "dll": "api-ms-win-core-winrt-l1-1-0.dll",
+        "fns": 1
+      },
+      {
+        "dll": "oleaut32.dll",
+        "fns": 4
+      },
+      {
+        "dll": "api-ms-win-core-winrt-error-l1-1-0.dll",
+        "fns": 1
+      },
+      {
+        "dll": "ws2_32.dll",
+        "fns": 19
+      },
+      {
+        "dll": "ADVAPI32.dll",
+        "fns": 5
+      },
+      {
+        "dll": "bcrypt.dll",
+        "fns": 1
+      },
+      {
+        "dll": "api-ms-win-crt-math-l1-1-0.dll",
+        "fns": 9
+      },
+      {
+        "dll": "api-ms-win-crt-string-l1-1-0.dll",
+        "fns": 4
+      },
+      {
+        "dll": "api-ms-win-crt-convert-l1-1-0.dll",
+        "fns": 3
+      },
+      {
+        "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+        "fns": 19
+      },
+      {
+        "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+        "fns": 2
+      },
+      {
+        "dll": "api-ms-win-crt-locale-l1-1-0.dll",
+        "fns": 1
+      },
+      {
+        "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+        "fns": 5
+      }
+    ],
+    "webview_related_imports": [],
+    "resource_count": 10,
+    "icon_groups": 1,
+    "icon_sizes": [
+      "0x0",
+      "128x128",
+      "64x64",
+      "48x48",
+      "32x32",
+      "24x24",
+      "16x16"
+    ],
+    "import_function_total": 395
+  }
+]

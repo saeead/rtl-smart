@@ -1,0 +1,225 @@
+{
+  "evidence_id": "ev_25d9290cb2cfce0632b0dca576b2c65bdc47e44e56e1e240effeba3df0159f7e",
+  "subject": {
+    "name": "pake-deepseek.exe",
+    "digest": {
+      "sha256": "3e4481083a8996ae5369bc58d197a8f892f5cb8fd76186179e9d11509c7d5bde"
+    },
+    "local_path": "C:\\Users\\<user>\\AppData\\Local\\Temp\\opencode\\msi-admin\\DeepSeek_x64\\PFiles\\DeepSeek\\pake-deepseek.exe",
+    "format": "pe",
+    "architecture": null
+  },
+  "provider": {
+    "id": "rea-artifact-graph",
+    "name": "REA safe artifact graph provider",
+    "version": "1"
+  },
+  "analysis_profile": null,
+  "predicate_type": "rea.analysis",
+  "operation": "inspect_artifact",
+  "parameters": {
+    "integrity_policy": "fail",
+    "input_path": "C:\\Users\\<user>\\AppData\\Local\\Temp\\opencode\\msi-admin\\DeepSeek_x64\\PFiles\\DeepSeek\\pake-deepseek.exe"
+  },
+  "raw_result": null,
+  "normalized_result": {
+    "inspection_id": "ai_eccf1139e06bba8e10f022e84f88082df3ec577654d39f8785e7417410b81fd1",
+    "subject": {
+      "manifest_id": "agm_fba065a3b0e0e1288903f808f861843e485ecc540498150cf26d9efe80cda052",
+      "root_artifact_id": "art_c782909174b4e984709d9be25dfe9533fc9bc2217af1edbc0550b1e2e56342e7",
+      "root_sha256": "3e4481083a8996ae5369bc58d197a8f892f5cb8fd76186179e9d11509c7d5bde",
+      "root_format": "pe"
+    },
+    "substeps": [
+      {
+        "substep_id": "ais_96f58e67deac04571081728876c8223801efde0852359869d3a09bffe71c281d",
+        "operation": "inventory_artifact",
+        "status": "completed",
+        "evidence_id": "ev_6eb09f5a3f028778b63047d83db3f1ab613253b1e0a86c614799d64e7eeb91cf",
+        "evidence": {
+          "evidence_id": "ev_6eb09f5a3f028778b63047d83db3f1ab613253b1e0a86c614799d64e7eeb91cf",
+          "subject": {
+            "name": "pake-deepseek.exe",
+            "digest": {
+              "sha256": "3e4481083a8996ae5369bc58d197a8f892f5cb8fd76186179e9d11509c7d5bde"
+            },
+            "local_path": "C:\\Users\\<user>\\AppData\\Local\\Temp\\opencode\\msi-admin\\DeepSeek_x64\\PFiles\\DeepSeek\\pake-deepseek.exe",
+            "format": "pe",
+            "architecture": null
+          },
+          "provider": {
+            "id": "rea-artifact-graph",
+            "name": "REA safe artifact graph provider",
+            "version": "1"
+          },
+          "analysis_profile": null,
+          "predicate_type": "rea.analysis",
+          "operation": "inventory_artifact",
+          "parameters": {
+            "integrity_policy": "fail"
+          },
+          "raw_result": null,
+          "normalized_result": {
+            "manifest": {
+              "manifest_id": "agm_fba065a3b0e0e1288903f808f861843e485ecc540498150cf26d9efe80cda052",
+              "root_artifact_id": "art_c782909174b4e984709d9be25dfe9533fc9bc2217af1edbc0550b1e2e56342e7",
+              "root_sha256": "3e4481083a8996ae5369bc58d197a8f892f5cb8fd76186179e9d11509c7d5bde",
+              "root_format": "pe",
+              "graph_sha256": "f743400f97478e783d05832b02551980247a73b7b9060ce1483bf9ad0a6410c3",
+              "node_count": 1,
+              "occurrence_count": 1,
+              "edge_count": 0
+            },
+            "nodes": [
+              {
+                "artifact_id": "art_c782909174b4e984709d9be25dfe9533fc9bc2217af1edbc0550b1e2e56342e7",
+                "format": "pe",
+                "sha256": "3e4481083a8996ae5369bc58d197a8f892f5cb8fd76186179e9d11509c7d5bde",
+                "size": 8570880,
+                "media_type": null,
+                "architecture": null,
+                "content_state": "materialized",
+                "limitations": []
+              }
+            ],
+            "occurrences": [
+              {
+                "occurrence_id": "occ_4d23475b6aaa30973f43360ef1cf9c721b5b0f5e382bbf4deda35189c1b6f5c6",
+                "artifact_id": "art_c782909174b4e984709d9be25dfe9533fc9bc2217af1edbc0550b1e2e56342e7",
+                "parent_occurrence_id": null,
+                "logical_path": ".",
+                "entry_kind": "file",
+                "artifact_kind": "executable",
+                "artifact_format": "pe",
+                "declared_size": 8570880,
+                "compressed_size": null,
+                "executable": true,
+                "encrypted": false,
+                "hash_status": "verified",
+                "source_location": null,
+                "limitations": []
+              }
+            ],
+            "edges": [],
+            "provenance": [],
+            "integrity_contradictions": [],
+            "coverage": {
+              "scope": "root",
+              "status": "complete"
+            },
+            "limitations": [
+              "Inventory covers root bytes only; child container entries were not examined."
+            ]
+          },
+          "confidence": "observed",
+          "authority": "shipped-artifact",
+          "environment": null,
+          "limitations": [
+            "Inventory covers root bytes only; child container entries were not examined."
+          ],
+          "relationship_coverage": null,
+          "locations": [],
+          "evidence_links": []
+        }
+      }
+    ],
+    "observations": [
+      {
+        "observation_id": "aio_47662887287acf2bc0abe0718760e369dadb3c86966533dd80a2ce105a993f30",
+        "kind": "root-manifest",
+        "subject": "art_c782909174b4e984709d9be25dfe9533fc9bc2217af1edbc0550b1e2e56342e7",
+        "value": {
+          "manifest_id": "agm_fba065a3b0e0e1288903f808f861843e485ecc540498150cf26d9efe80cda052",
+          "root_artifact_id": "art_c782909174b4e984709d9be25dfe9533fc9bc2217af1edbc0550b1e2e56342e7",
+          "root_sha256": "3e4481083a8996ae5369bc58d197a8f892f5cb8fd76186179e9d11509c7d5bde",
+          "root_format": "pe",
+          "graph_sha256": "f743400f97478e783d05832b02551980247a73b7b9060ce1483bf9ad0a6410c3",
+          "node_count": 1,
+          "occurrence_count": 1,
+          "edge_count": 0
+        },
+        "evidence_id": "ev_6eb09f5a3f028778b63047d83db3f1ab613253b1e0a86c614799d64e7eeb91cf"
+      }
+    ],
+    "hypotheses": [
+      {
+        "hypothesis_id": "aih_5b53d39f8b7fbb84264d01def9a7b82aed8d534624de735c91cfb311d7176cc5",
+        "statement": "The PE artifact may contain managed CLI metadata or native code; inventory bytes alone do not distinguish them.",
+        "confidence": "low",
+        "basis_evidence_ids": [
+          "ev_6eb09f5a3f028778b63047d83db3f1ab613253b1e0a86c614799d64e7eeb91cf"
+        ],
+        "limitation": "Format classification proposes a bounded follow-up; it is not semantic proof."
+      }
+    ],
+    "contradictions": [],
+    "unexplored_branches": [
+      {
+        "branch_id": "aib_fb161226e0652f6ad01a55371ec760c24e61965adb4f2c38bb07e328bc86b855",
+        "reason": "format-specific-analysis-required",
+        "detail": "inspect_managed_artifact was not run by provider-neutral artifact inspection.",
+        "next_probe": {
+          "operation": "inspect_managed_artifact",
+          "rationale": "Check execution-free CLI metadata before choosing a deep native provider.",
+          "authority": "managed-static-analysis"
+        },
+        "evidence_id": "ev_6eb09f5a3f028778b63047d83db3f1ab613253b1e0a86c614799d64e7eeb91cf"
+      },
+      {
+        "branch_id": "aib_2c90fcd03f26154f1504f1b12f049ff448232fa6de606e31c91fd76a8c9c81fd",
+        "reason": "format-specific-analysis-required",
+        "detail": "open_binary was not run by provider-neutral artifact inspection.",
+        "next_probe": {
+          "operation": "open_binary",
+          "rationale": "Open as native code only when managed inspection reports a native or mixed boundary.",
+          "authority": "native-analysis-provider"
+        },
+        "evidence_id": "ev_6eb09f5a3f028778b63047d83db3f1ab613253b1e0a86c614799d64e7eeb91cf"
+      }
+    ],
+    "next_probes": [
+      {
+        "operation": "inspect_managed_artifact",
+        "rationale": "Check execution-free CLI metadata before choosing a deep native provider.",
+        "authority": "managed-static-analysis"
+      },
+      {
+        "operation": "open_binary",
+        "rationale": "Open as native code only when managed inspection reports a native or mixed boundary.",
+        "authority": "native-analysis-provider"
+      }
+    ],
+    "coverage": {
+      "status": "complete-within-substeps",
+      "substeps_completed": 1,
+      "observations_retained": 1,
+      "observations_omitted": 0,
+      "hypotheses_retained": 1,
+      "hypotheses_omitted": 0,
+      "unexplored_branches_retained": 2,
+      "unexplored_branches_omitted": 0,
+      "next_probes_retained": 2,
+      "next_probes_omitted": 0
+    },
+    "evidence_links": [
+      "ev_6eb09f5a3f028778b63047d83db3f1ab613253b1e0a86c614799d64e7eeb91cf"
+    ],
+    "limitations": [
+      "Inspection derives bounded static hypotheses and next probes; it does not execute the artifact or claim format-specific semantics.",
+      "Inventory covers root bytes only; child container entries were not examined."
+    ]
+  },
+  "confidence": "observed",
+  "authority": "shipped-artifact",
+  "environment": null,
+  "limitations": [
+    "Inspection derives bounded static hypotheses and next probes; it does not execute the artifact or claim format-specific semantics.",
+    "Inventory covers root bytes only; child container entries were not examined."
+  ],
+  "relationship_coverage": null,
+  "locations": [],
+  "evidence_links": [
+    "ev_6eb09f5a3f028778b63047d83db3f1ab613253b1e0a86c614799d64e7eeb91cf"
+  ],
+  "caller_input_path": "C:\\Users\\<user>\\AppData\\Local\\Temp\\opencode\\msi-admin\\DeepSeek_x64\\PFiles\\DeepSeek\\pake-deepseek.exe"
+}

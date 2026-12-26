@@ -1,0 +1,7 @@
+{
+  "enabled": true,
+  "rtlThreshold": 0.3,
+  "ltrThreshold": 0.15,
+  "maxTextLength": 6000,
+  "observeShadowRoots": true
+}

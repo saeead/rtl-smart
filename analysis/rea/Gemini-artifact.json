@@ -1,0 +1,225 @@
+{
+  "evidence_id": "ev_a5f51360cfa113f9ed4929aece50a8380b910dcee64eba64b37aa5e02774d8c3",
+  "subject": {
+    "name": "pake-gemini.exe",
+    "digest": {
+      "sha256": "aa13e5be1bc9a6ccad995dc0c066615afd0ac45d23829356296b643320b971d4"
+    },
+    "local_path": "C:\\Users\\<user>\\AppData\\Local\\Temp\\opencode\\msi-admin\\Gemini_x64\\PFiles\\Gemini\\pake-gemini.exe",
+    "format": "pe",
+    "architecture": null
+  },
+  "provider": {
+    "id": "rea-artifact-graph",
+    "name": "REA safe artifact graph provider",
+    "version": "1"
+  },
+  "analysis_profile": null,
+  "predicate_type": "rea.analysis",
+  "operation": "inspect_artifact",
+  "parameters": {
+    "integrity_policy": "fail",
+    "input_path": "C:\\Users\\<user>\\AppData\\Local\\Temp\\opencode\\msi-admin\\Gemini_x64\\PFiles\\Gemini\\pake-gemini.exe"
+  },
+  "raw_result": null,
+  "normalized_result": {
+    "inspection_id": "ai_cc3be9db4ac85b3f66032e6ccacbf8a96b6fce4a40b2099b721e3724c99d88c2",
+    "subject": {
+      "manifest_id": "agm_f751c7338518e15fe84ba0502e8379c73f41f33571ff38750f1d9b38f879557d",
+      "root_artifact_id": "art_2fdc9a7e2edf83a491ff06e9ee050cac72195eb2e7dbcad9026f4559a866aa3f",
+      "root_sha256": "aa13e5be1bc9a6ccad995dc0c066615afd0ac45d23829356296b643320b971d4",
+      "root_format": "pe"
+    },
+    "substeps": [
+      {
+        "substep_id": "ais_f09f0cd509c28cc434d864da302039afcd42b6e23f7beec26a95c2ad44ce3475",
+        "operation": "inventory_artifact",
+        "status": "completed",
+        "evidence_id": "ev_2a701e64a287db5597125d8b0a8b237d715eae889dbcc0957a96d27cb82644d6",
+        "evidence": {
+          "evidence_id": "ev_2a701e64a287db5597125d8b0a8b237d715eae889dbcc0957a96d27cb82644d6",
+          "subject": {
+            "name": "pake-gemini.exe",
+            "digest": {
+              "sha256": "aa13e5be1bc9a6ccad995dc0c066615afd0ac45d23829356296b643320b971d4"
+            },
+            "local_path": "C:\\Users\\<user>\\AppData\\Local\\Temp\\opencode\\msi-admin\\Gemini_x64\\PFiles\\Gemini\\pake-gemini.exe",
+            "format": "pe",
+            "architecture": null
+          },
+          "provider": {
+            "id": "rea-artifact-graph",
+            "name": "REA safe artifact graph provider",
+            "version": "1"
+          },
+          "analysis_profile": null,
+          "predicate_type": "rea.analysis",
+          "operation": "inventory_artifact",
+          "parameters": {
+            "integrity_policy": "fail"
+          },
+          "raw_result": null,
+          "normalized_result": {
+            "manifest": {
+              "manifest_id": "agm_f751c7338518e15fe84ba0502e8379c73f41f33571ff38750f1d9b38f879557d",
+              "root_artifact_id": "art_2fdc9a7e2edf83a491ff06e9ee050cac72195eb2e7dbcad9026f4559a866aa3f",
+              "root_sha256": "aa13e5be1bc9a6ccad995dc0c066615afd0ac45d23829356296b643320b971d4",
+              "root_format": "pe",
+              "graph_sha256": "3306e9c976743ac49101f70b5d2e23fcef9eb8c05b31f0059f5ab6652e0738e1",
+              "node_count": 1,
+              "occurrence_count": 1,
+              "edge_count": 0
+            },
+            "nodes": [
+              {
+                "artifact_id": "art_2fdc9a7e2edf83a491ff06e9ee050cac72195eb2e7dbcad9026f4559a866aa3f",
+                "format": "pe",
+                "sha256": "aa13e5be1bc9a6ccad995dc0c066615afd0ac45d23829356296b643320b971d4",
+                "size": 8563200,
+                "media_type": null,
+                "architecture": null,
+                "content_state": "materialized",
+                "limitations": []
+              }
+            ],
+            "occurrences": [
+              {
+                "occurrence_id": "occ_f048fdde7ccc729a6ab25a18183c6726c6062c1b8a12c0453f8f5beefb1f95ca",
+                "artifact_id": "art_2fdc9a7e2edf83a491ff06e9ee050cac72195eb2e7dbcad9026f4559a866aa3f",
+                "parent_occurrence_id": null,
+                "logical_path": ".",
+                "entry_kind": "file",
+                "artifact_kind": "executable",
+                "artifact_format": "pe",
+                "declared_size": 8563200,
+                "compressed_size": null,
+                "executable": true,
+                "encrypted": false,
+                "hash_status": "verified",
+                "source_location": null,
+                "limitations": []
+              }
+            ],
+            "edges": [],
+            "provenance": [],
+            "integrity_contradictions": [],
+            "coverage": {
+              "scope": "root",
+              "status": "complete"
+            },
+            "limitations": [
+              "Inventory covers root bytes only; child container entries were not examined."
+            ]
+          },
+          "confidence": "observed",
+          "authority": "shipped-artifact",
+          "environment": null,
+          "limitations": [
+            "Inventory covers root bytes only; child container entries were not examined."
+          ],
+          "relationship_coverage": null,
+          "locations": [],
+          "evidence_links": []
+        }
+      }
+    ],
+    "observations": [
+      {
+        "observation_id": "aio_f1e5ef0022782cbfcfae20b4bf4ef83f91c29597a0b82d0ed73d8de45a484e41",
+        "kind": "root-manifest",
+        "subject": "art_2fdc9a7e2edf83a491ff06e9ee050cac72195eb2e7dbcad9026f4559a866aa3f",
+        "value": {
+          "manifest_id": "agm_f751c7338518e15fe84ba0502e8379c73f41f33571ff38750f1d9b38f879557d",
+          "root_artifact_id": "art_2fdc9a7e2edf83a491ff06e9ee050cac72195eb2e7dbcad9026f4559a866aa3f",
+          "root_sha256": "aa13e5be1bc9a6ccad995dc0c066615afd0ac45d23829356296b643320b971d4",
+          "root_format": "pe",
+          "graph_sha256": "3306e9c976743ac49101f70b5d2e23fcef9eb8c05b31f0059f5ab6652e0738e1",
+          "node_count": 1,
+          "occurrence_count": 1,
+          "edge_count": 0
+        },
+        "evidence_id": "ev_2a701e64a287db5597125d8b0a8b237d715eae889dbcc0957a96d27cb82644d6"
+      }
+    ],
+    "hypotheses": [
+      {
+        "hypothesis_id": "aih_ceef3e3821535f163651717efb74d351966901f1ad7ace8538205643f4fd6800",
+        "statement": "The PE artifact may contain managed CLI metadata or native code; inventory bytes alone do not distinguish them.",
+        "confidence": "low",
+        "basis_evidence_ids": [
+          "ev_2a701e64a287db5597125d8b0a8b237d715eae889dbcc0957a96d27cb82644d6"
+        ],
+        "limitation": "Format classification proposes a bounded follow-up; it is not semantic proof."
+      }
+    ],
+    "contradictions": [],
+    "unexplored_branches": [
+      {
+        "branch_id": "aib_520293a3312b96dcacbacf632956709b997ca6e6d95778e97992430a2a4af27d",
+        "reason": "format-specific-analysis-required",
+        "detail": "inspect_managed_artifact was not run by provider-neutral artifact inspection.",
+        "next_probe": {
+          "operation": "inspect_managed_artifact",
+          "rationale": "Check execution-free CLI metadata before choosing a deep native provider.",
+          "authority": "managed-static-analysis"
+        },
+        "evidence_id": "ev_2a701e64a287db5597125d8b0a8b237d715eae889dbcc0957a96d27cb82644d6"
+      },
+      {
+        "branch_id": "aib_87f2586afa11336206920690f815f8765cb363b064338c611f9366389e480310",
+        "reason": "format-specific-analysis-required",
+        "detail": "open_binary was not run by provider-neutral artifact inspection.",
+        "next_probe": {
+          "operation": "open_binary",
+          "rationale": "Open as native code only when managed inspection reports a native or mixed boundary.",
+          "authority": "native-analysis-provider"
+        },
+        "evidence_id": "ev_2a701e64a287db5597125d8b0a8b237d715eae889dbcc0957a96d27cb82644d6"
+      }
+    ],
+    "next_probes": [
+      {
+        "operation": "inspect_managed_artifact",
+        "rationale": "Check execution-free CLI metadata before choosing a deep native provider.",
+        "authority": "managed-static-analysis"
+      },
+      {
+        "operation": "open_binary",
+        "rationale": "Open as native code only when managed inspection reports a native or mixed boundary.",
+        "authority": "native-analysis-provider"
+      }
+    ],
+    "coverage": {
+      "status": "complete-within-substeps",
+      "substeps_completed": 1,
+      "observations_retained": 1,
+      "observations_omitted": 0,
+      "hypotheses_retained": 1,
+      "hypotheses_omitted": 0,
+      "unexplored_branches_retained": 2,
+      "unexplored_branches_omitted": 0,
+      "next_probes_retained": 2,
+      "next_probes_omitted": 0
+    },
+    "evidence_links": [
+      "ev_2a701e64a287db5597125d8b0a8b237d715eae889dbcc0957a96d27cb82644d6"
+    ],
+    "limitations": [
+      "Inspection derives bounded static hypotheses and next probes; it does not execute the artifact or claim format-specific semantics.",
+      "Inventory covers root bytes only; child container entries were not examined."
+    ]
+  },
+  "confidence": "observed",
+  "authority": "shipped-artifact",
+  "environment": null,
+  "limitations": [
+    "Inspection derives bounded static hypotheses and next probes; it does not execute the artifact or claim format-specific semantics.",
+    "Inventory covers root bytes only; child container entries were not examined."
+  ],
+  "relationship_coverage": null,
+  "locations": [],
+  "evidence_links": [
+    "ev_2a701e64a287db5597125d8b0a8b237d715eae889dbcc0957a96d27cb82644d6"
+  ],
+  "caller_input_path": "C:\\Users\\<user>\\AppData\\Local\\Temp\\opencode\\msi-admin\\Gemini_x64\\PFiles\\Gemini\\pake-gemini.exe"
+}

@@ -1,0 +1,225 @@
+{
+  "evidence_id": "ev_53b9e427aedd2b6d42e91ce40575250e6a17cb98af08765a2ea81756dfe9e379",
+  "subject": {
+    "name": "pake-excalidraw.exe",
+    "digest": {
+      "sha256": "e296df48e500cd45737c7516f18b3a16517764db426c472c28a9f61cedecd0c8"
+    },
+    "local_path": "C:\\Users\\<user>\\AppData\\Local\\Temp\\opencode\\msi-admin\\Excalidraw_x64\\PFiles\\Excalidraw\\pake-excalidraw.exe",
+    "format": "pe",
+    "architecture": null
+  },
+  "provider": {
+    "id": "rea-artifact-graph",
+    "name": "REA safe artifact graph provider",
+    "version": "1"
+  },
+  "analysis_profile": null,
+  "predicate_type": "rea.analysis",
+  "operation": "inspect_artifact",
+  "parameters": {
+    "integrity_policy": "fail",
+    "input_path": "C:\\Users\\<user>\\AppData\\Local\\Temp\\opencode\\msi-admin\\Excalidraw_x64\\PFiles\\Excalidraw\\pake-excalidraw.exe"
+  },
+  "raw_result": null,
+  "normalized_result": {
+    "inspection_id": "ai_58e76a53a61ae6779b66843d8e9ff33538d64466fce29555f5d2e2a614527fa7",
+    "subject": {
+      "manifest_id": "agm_90d3f56188ae0a9ce1e289be2ff2e565f4cc871e53c8fb3bb17cbae9ff404c4c",
+      "root_artifact_id": "art_d531f9b18427c653d8f782c492b2877dd83c0ed9a3d1bc7695f0c23519105a05",
+      "root_sha256": "e296df48e500cd45737c7516f18b3a16517764db426c472c28a9f61cedecd0c8",
+      "root_format": "pe"
+    },
+    "substeps": [
+      {
+        "substep_id": "ais_2d9aed9118c9c645801a4e6a164b584ee057abbe3be326dff353cf6f1ee96981",
+        "operation": "inventory_artifact",
+        "status": "completed",
+        "evidence_id": "ev_e0a2e0b0d9f8d2043e515516724e5891352e69e6d7a27e21d534b157fc2d6de5",
+        "evidence": {
+          "evidence_id": "ev_e0a2e0b0d9f8d2043e515516724e5891352e69e6d7a27e21d534b157fc2d6de5",
+          "subject": {
+            "name": "pake-excalidraw.exe",
+            "digest": {
+              "sha256": "e296df48e500cd45737c7516f18b3a16517764db426c472c28a9f61cedecd0c8"
+            },
+            "local_path": "C:\\Users\\<user>\\AppData\\Local\\Temp\\opencode\\msi-admin\\Excalidraw_x64\\PFiles\\Excalidraw\\pake-excalidraw.exe",
+            "format": "pe",
+            "architecture": null
+          },
+          "provider": {
+            "id": "rea-artifact-graph",
+            "name": "REA safe artifact graph provider",
+            "version": "1"
+          },
+          "analysis_profile": null,
+          "predicate_type": "rea.analysis",
+          "operation": "inventory_artifact",
+          "parameters": {
+            "integrity_policy": "fail"
+          },
+          "raw_result": null,
+          "normalized_result": {
+            "manifest": {
+              "manifest_id": "agm_90d3f56188ae0a9ce1e289be2ff2e565f4cc871e53c8fb3bb17cbae9ff404c4c",
+              "root_artifact_id": "art_d531f9b18427c653d8f782c492b2877dd83c0ed9a3d1bc7695f0c23519105a05",
+              "root_sha256": "e296df48e500cd45737c7516f18b3a16517764db426c472c28a9f61cedecd0c8",
+              "root_format": "pe",
+              "graph_sha256": "21562047a7169906ad568f884f552bf2cb2a65a8634ab2ba98404e95d103c8d2",
+              "node_count": 1,
+              "occurrence_count": 1,
+              "edge_count": 0
+            },
+            "nodes": [
+              {
+                "artifact_id": "art_d531f9b18427c653d8f782c492b2877dd83c0ed9a3d1bc7695f0c23519105a05",
+                "format": "pe",
+                "sha256": "e296df48e500cd45737c7516f18b3a16517764db426c472c28a9f61cedecd0c8",
+                "size": 8559616,
+                "media_type": null,
+                "architecture": null,
+                "content_state": "materialized",
+                "limitations": []
+              }
+            ],
+            "occurrences": [
+              {
+                "occurrence_id": "occ_a28b30c20c7c3f9b9c52d37bd9f23479be21f77191674e9515df7f5d842d0f9c",
+                "artifact_id": "art_d531f9b18427c653d8f782c492b2877dd83c0ed9a3d1bc7695f0c23519105a05",
+                "parent_occurrence_id": null,
+                "logical_path": ".",
+                "entry_kind": "file",
+                "artifact_kind": "executable",
+                "artifact_format": "pe",
+                "declared_size": 8559616,
+                "compressed_size": null,
+                "executable": true,
+                "encrypted": false,
+                "hash_status": "verified",
+                "source_location": null,
+                "limitations": []
+              }
+            ],
+            "edges": [],
+            "provenance": [],
+            "integrity_contradictions": [],
+            "coverage": {
+              "scope": "root",
+              "status": "complete"
+            },
+            "limitations": [
+              "Inventory covers root bytes only; child container entries were not examined."
+            ]
+          },
+          "confidence": "observed",
+          "authority": "shipped-artifact",
+          "environment": null,
+          "limitations": [
+            "Inventory covers root bytes only; child container entries were not examined."
+          ],
+          "relationship_coverage": null,
+          "locations": [],
+          "evidence_links": []
+        }
+      }
+    ],
+    "observations": [
+      {
+        "observation_id": "aio_00d388beca768765db5b79cceb7a280e6d627ebfcdf9fbbad8d03ce956a88753",
+        "kind": "root-manifest",
+        "subject": "art_d531f9b18427c653d8f782c492b2877dd83c0ed9a3d1bc7695f0c23519105a05",
+        "value": {
+          "manifest_id": "agm_90d3f56188ae0a9ce1e289be2ff2e565f4cc871e53c8fb3bb17cbae9ff404c4c",
+          "root_artifact_id": "art_d531f9b18427c653d8f782c492b2877dd83c0ed9a3d1bc7695f0c23519105a05",
+          "root_sha256": "e296df48e500cd45737c7516f18b3a16517764db426c472c28a9f61cedecd0c8",
+          "root_format": "pe",
+          "graph_sha256": "21562047a7169906ad568f884f552bf2cb2a65a8634ab2ba98404e95d103c8d2",
+          "node_count": 1,
+          "occurrence_count": 1,
+          "edge_count": 0
+        },
+        "evidence_id": "ev_e0a2e0b0d9f8d2043e515516724e5891352e69e6d7a27e21d534b157fc2d6de5"
+      }
+    ],
+    "hypotheses": [
+      {
+        "hypothesis_id": "aih_5d7adb93308530e84af1d2777ce82a9de59912ba7bc5b2d94fc4fa6852c35de5",
+        "statement": "The PE artifact may contain managed CLI metadata or native code; inventory bytes alone do not distinguish them.",
+        "confidence": "low",
+        "basis_evidence_ids": [
+          "ev_e0a2e0b0d9f8d2043e515516724e5891352e69e6d7a27e21d534b157fc2d6de5"
+        ],
+        "limitation": "Format classification proposes a bounded follow-up; it is not semantic proof."
+      }
+    ],
+    "contradictions": [],
+    "unexplored_branches": [
+      {
+        "branch_id": "aib_6af250c480b957a54e12d2e4e445b0823b866e413111531df283ea035363e0c1",
+        "reason": "format-specific-analysis-required",
+        "detail": "inspect_managed_artifact was not run by provider-neutral artifact inspection.",
+        "next_probe": {
+          "operation": "inspect_managed_artifact",
+          "rationale": "Check execution-free CLI metadata before choosing a deep native provider.",
+          "authority": "managed-static-analysis"
+        },
+        "evidence_id": "ev_e0a2e0b0d9f8d2043e515516724e5891352e69e6d7a27e21d534b157fc2d6de5"
+      },
+      {
+        "branch_id": "aib_f1bd3175bdace9f83ba503910b3165e8c2647277ab4a57c7734bcc333e465122",
+        "reason": "format-specific-analysis-required",
+        "detail": "open_binary was not run by provider-neutral artifact inspection.",
+        "next_probe": {
+          "operation": "open_binary",
+          "rationale": "Open as native code only when managed inspection reports a native or mixed boundary.",
+          "authority": "native-analysis-provider"
+        },
+        "evidence_id": "ev_e0a2e0b0d9f8d2043e515516724e5891352e69e6d7a27e21d534b157fc2d6de5"
+      }
+    ],
+    "next_probes": [
+      {
+        "operation": "inspect_managed_artifact",
+        "rationale": "Check execution-free CLI metadata before choosing a deep native provider.",
+        "authority": "managed-static-analysis"
+      },
+      {
+        "operation": "open_binary",
+        "rationale": "Open as native code only when managed inspection reports a native or mixed boundary.",
+        "authority": "native-analysis-provider"
+      }
+    ],
+    "coverage": {
+      "status": "complete-within-substeps",
+      "substeps_completed": 1,
+      "observations_retained": 1,
+      "observations_omitted": 0,
+      "hypotheses_retained": 1,
+      "hypotheses_omitted": 0,
+      "unexplored_branches_retained": 2,
+      "unexplored_branches_omitted": 0,
+      "next_probes_retained": 2,
+      "next_probes_omitted": 0
+    },
+    "evidence_links": [
+      "ev_e0a2e0b0d9f8d2043e515516724e5891352e69e6d7a27e21d534b157fc2d6de5"
+    ],
+    "limitations": [
+      "Inspection derives bounded static hypotheses and next probes; it does not execute the artifact or claim format-specific semantics.",
+      "Inventory covers root bytes only; child container entries were not examined."
+    ]
+  },
+  "confidence": "observed",
+  "authority": "shipped-artifact",
+  "environment": null,
+  "limitations": [
+    "Inspection derives bounded static hypotheses and next probes; it does not execute the artifact or claim format-specific semantics.",
+    "Inventory covers root bytes only; child container entries were not examined."
+  ],
+  "relationship_coverage": null,
+  "locations": [],
+  "evidence_links": [
+    "ev_e0a2e0b0d9f8d2043e515516724e5891352e69e6d7a27e21d534b157fc2d6de5"
+  ],
+  "caller_input_path": "C:\\Users\\<user>\\AppData\\Local\\Temp\\opencode\\msi-admin\\Excalidraw_x64\\PFiles\\Excalidraw\\pake-excalidraw.exe"
+}

@@ -1,0 +1,21 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+.idea/
+.vscode/
+
+# Node.js
+node_modules/
+npm-debug.log*
+
+# Runtime / build output
+logs/
+*.log
+*.rtl-orig
+*.rtl-orig.exe
+*.rtl-new
+dist/
+out/
+build/
